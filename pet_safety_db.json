@@ -1,0 +1,5529 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "Educational veterinary reference compiled from established toxicology guidelines (ASPCA Animal Poison Control & Merck Veterinary Manual). Always contact your veterinarian or an animal poison hotline immediately if your pet ingests a toxic or unknown substance.",
+  "emergency_contacts": {
+    "aspca_animal_poison_control": "+1-888-426-4435",
+    "pet_poison_helpline": "+1-855-764-7661"
+  },
+  "items": [
+    {
+      "id": "grapes",
+      "name": "Grapes & Raisins",
+      "aliases": [
+        "grape",
+        "grapes",
+        "raisin",
+        "raisins",
+        "currant",
+        "currants",
+        "sultana",
+        "sultanas",
+        "zante currant",
+        "grape juice"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Tartaric acid and potassium bitartrate",
+        "clinical_signs": "Vomiting within 6-12 hours, lethargy, diarrhea, abdominal pain, oliguria, acute kidney failure",
+        "action": "Contact an emergency vet immediately; decontamination is time-critical even for small quantities."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Tartaric acid (feline renal sensitivity documented)",
+        "clinical_signs": "Vomiting, anorexia, lethargy, potential acute kidney injury",
+        "action": "Avoid completely and contact a veterinarian promptly if ingested."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Seedless watermelon",
+        "Peeled apple slices (no seeds)"
+      ]
+    },
+    {
+      "id": "xylitol",
+      "name": "Xylitol (Birch Sugar)",
+      "aliases": [
+        "xylitol",
+        "birch sugar",
+        "sugar-free gum",
+        "sugar free gum",
+        "sugar-free peanut butter",
+        "sugar free mints",
+        "wood sugar"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Xylitol (triggers rapid insulin surge and hepatic necrosis)",
+        "clinical_signs": "Severe hypoglycemia within 15-60 min, vomiting, weakness, ataxia, tremors, seizures, acute liver failure",
+        "action": "EMERGENCY — go to an ER vet immediately. Bring packaging to calculate mg/kg dose."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Xylitol (lower insulinemic sensitivity in cats than dogs, still unsafe)",
+        "clinical_signs": "Mild GI upset; keep all sugar-free products away from cats",
+        "action": "Do not offer xylitol-sweetened foods; monitor and call vet if large amount consumed."
+      },
+      "safe_alternatives": [
+        "Plain unsweetened peanut butter (xylitol-free)",
+        "Plain pumpkin puree",
+        "Freeze-dried salmon treats"
+      ]
+    },
+    {
+      "id": "lilies",
+      "name": "True Lilies (Easter, Asiatic, Tiger, Stargazer, Daylily)",
+      "aliases": [
+        "lily",
+        "lilies",
+        "easter lily",
+        "asiatic lily",
+        "tiger lily",
+        "stargazer lily",
+        "daylily",
+        "daylilies",
+        "oriental lily",
+        "lily pollen"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Mild GI irritants (true lilies are not renal-toxic to dogs; note lily of the valley IS cardiac-toxic)",
+        "clinical_signs": "Mild vomiting or drooling; if Lily of the Valley, cardiac arrhythmias occur",
+        "action": "Identify exact lily species; monitor dogs closely and contact vet if Lily of the Valley."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Unidentified nephrotoxin present in leaves, petals, pollen, and vase water",
+        "clinical_signs": "Vomiting within 2 hours, lethargy, increased thirst/urination, acute fatal kidney failure within 24-72 hours",
+        "action": "TRUE FELINE EMERGENCY — even licking pollen off fur or drinking vase water requires immediate ER hospitalization and IV fluids."
+      },
+      "safe_alternatives": [
+        "Roses (thornless)",
+        "Sunflowers",
+        "Orchids",
+        "Cat grass (wheatgrass)"
+      ]
+    },
+    {
+      "id": "chocolate-dark",
+      "name": "Dark & Baker's Chocolate",
+      "aliases": [
+        "chocolate",
+        "dark chocolate",
+        "bakers chocolate",
+        "baker's chocolate",
+        "cocoa powder",
+        "cacao",
+        "cacao nibs",
+        "espresso beans",
+        "unsweetened chocolate"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Theobromine and caffeine (methylxanthines)",
+        "clinical_signs": "Restlessness, panting, vomiting, diarrhea, racing heart, tremors, seizures, collapse",
+        "action": "Calculate weight and ounce/percent cocoa and call vet or ASPCA Poison Control immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Theobromine and caffeine (methylxanthines)",
+        "clinical_signs": "Vomiting, diarrhea, agitation, tachycardia, tremors, seizures",
+        "action": "Seek prompt veterinary assessment — cats are highly sensitive to methylxanthines."
+      },
+      "safe_alternatives": [
+        "Unsweetened carob treats",
+        "Freeze-dried chicken bites",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "chocolate-milk",
+      "name": "Milk Chocolate",
+      "aliases": [
+        "milk chocolate",
+        "chocolate chips",
+        "hot chocolate",
+        "chocolate milk",
+        "chocolate cake",
+        "brownie",
+        "brownies"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Theobromine and caffeine (lower concentration than dark chocolate, dangerous in moderate doses)",
+        "clinical_signs": "Vomiting, diarrhea, hyperactivity, increased heart rate, tremors in smaller dogs",
+        "action": "Calculate dog weight vs ounces eaten and consult a vet; small dogs can reach toxic thresholds quickly."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Theobromine and caffeine",
+        "clinical_signs": "GI upset, restlessness, elevated heart rate, tremors",
+        "action": "Contact veterinarian with estimated amount ingested."
+      },
+      "safe_alternatives": [
+        "Carob pet biscuits",
+        "Plain freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "chocolate-white",
+      "name": "White Chocolate",
+      "aliases": [
+        "white chocolate",
+        "white chocolate chips"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Negligible theobromine, but very high fat and sugar",
+        "clinical_signs": "Vomiting, diarrhea, risk of pancreatitis in sensitive dogs",
+        "action": "Avoid sharing; monitor for GI upset or abdominal discomfort."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High dairy fat and sugar",
+        "clinical_signs": "Diarrhea or vomiting from lactose and fat",
+        "action": "Avoid offering; monitor for mild GI upset."
+      },
+      "safe_alternatives": [
+        "Plain cooked turkey",
+        "Freeze-dried chicken"
+      ]
+    },
+    {
+      "id": "onions",
+      "name": "Onions, Shallots & Scallions",
+      "aliases": [
+        "onion",
+        "onions",
+        "red onion",
+        "white onion",
+        "yellow onion",
+        "shallot",
+        "shallots",
+        "scallions",
+        "green onion",
+        "onion powder",
+        "french onion soup"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "N-propyl disulfide and organosulfoxides (oxidative damage to red blood cells)",
+        "clinical_signs": "Delayed hemolytic anemia (1-5 days): weakness, pale gums, rapid breathing, dark/reddish urine, vomiting",
+        "action": "Avoid raw, cooked, dehydrated, and powdered onion completely; call vet if >0.5% body weight ingested."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "N-propyl disulfide (cats are 2-3x more susceptible to Heinz body anemia than dogs)",
+        "clinical_signs": "Weakness, pale gums, lethargy, vomiting, dark urine, severe hemolytic anemia",
+        "action": "Seek veterinary care promptly — even small amounts of onion powder in baby food or broth can harm cats."
+      },
+      "safe_alternatives": [
+        "Plain steamed carrots",
+        "Plain green beans",
+        "Plain boiled chicken"
+      ]
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic & Garlic Powder",
+      "aliases": [
+        "garlic",
+        "garlic bread",
+        "garlic powder",
+        "roasted garlic",
+        "minced garlic"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Thiosulfates and N-propyl disulfide (3-5x more concentrated than onion)",
+        "clinical_signs": "Vomiting, drooling, lethargy, pale gums, elevated heart rate, delayed Heinz body hemolytic anemia",
+        "action": "Contact your vet with weight and amount consumed (especially concentrated garlic powder or whole cloves)."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Organosulfoxides (extreme feline red blood cell fragility)",
+        "clinical_signs": "Vomiting, lethargy, pale gums, rapid breathing, hemolytic anemia",
+        "action": "Contact a veterinarian promptly even after small ingestions."
+      },
+      "safe_alternatives": [
+        "Plain cooked salmon",
+        "Plain pumpkin puree"
+      ]
+    },
+    {
+      "id": "macadamia",
+      "name": "Macadamia Nuts",
+      "aliases": [
+        "macadamia",
+        "macadamia nut",
+        "macadamia nuts",
+        "white chocolate macadamia cookie"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Unidentified compound toxic specifically to dogs",
+        "clinical_signs": "Hind-limb weakness within 12 hours, tremors, vomiting, hyperthermia, lethargy",
+        "action": "Contact veterinarian if ingested (especially >0.7 g/kg or paired with chocolate)."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High fat content (pancreatitis/GI upset risk)",
+        "clinical_signs": "Vomiting, loose stool, lethargy",
+        "action": "Avoid sharing nuts with cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried chicken breast",
+        "Plain cooked green beans"
+      ]
+    },
+    {
+      "id": "ibuprofen",
+      "name": "Ibuprofen (Advil, Motrin)",
+      "aliases": [
+        "ibuprofen",
+        "advil",
+        "motrin",
+        "nsaid",
+        "nsaids",
+        "midol"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Non-steroidal anti-inflammatory inhibition of renal and gastric prostaglandins",
+        "clinical_signs": "Stomach ulcers, black tarry stool, vomiting blood, acute kidney failure, seizures at high doses",
+        "action": "EMERGENCY — call vet or poison hotline immediately; never give human NSAIDs to pets."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Severe feline NSAID toxicity (cats lack glucuronidation pathways)",
+        "clinical_signs": "Rapid acute kidney failure, severe gastric ulceration, vomiting, coma",
+        "action": "TRUE EMERGENCY — even a fraction of one tablet can be fatal to a cat."
+      },
+      "safe_alternatives": [
+        "Veterinarian-prescribed pet-specific pain medication only"
+      ]
+    },
+    {
+      "id": "acetaminophen",
+      "name": "Acetaminophen / Paracetamol (Tylenol)",
+      "aliases": [
+        "acetaminophen",
+        "tylenol",
+        "paracetamol",
+        "excedrin",
+        "nyquil",
+        "dayquil"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "NAPQI hepatic metabolite causing liver necrosis and methemoglobinemia",
+        "clinical_signs": "Brown/muddy gums, facial swelling, vomiting, jaundice, acute liver failure",
+        "action": "EMERGENCY — seek immediate veterinary care for N-acetylcysteine antidote therapy."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Extreme deficiency in glucuronyl transferase — catastrophic methemoglobinemia",
+        "clinical_signs": "Chocolate-brown gums, swollen face/paws, severe respiratory distress, rapid death",
+        "action": "CRITICAL FELINE EMERGENCY — a single regular-strength pill can kill a cat. Go to ER immediately."
+      },
+      "safe_alternatives": [
+        "Veterinarian-prescribed pet-specific medication only"
+      ]
+    },
+    {
+      "id": "naproxen",
+      "name": "Naproxen (Aleve)",
+      "aliases": [
+        "naproxen",
+        "aleve",
+        "naprosyn"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Long-half-life NSAID causing severe GI perforation and renal failure",
+        "clinical_signs": "Vomiting, melena (dark stool), abdominal pain, acute kidney injury",
+        "action": "EMERGENCY — narrow safety margin in dogs; seek veterinary decontamination immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Extreme feline NSAID nephrotoxicity and gastric ulceration",
+        "clinical_signs": "Vomiting, lethargy, acute kidney failure, GI bleeding",
+        "action": "CRITICAL EMERGENCY — seek ER veterinary care immediately."
+      },
+      "safe_alternatives": [
+        "Veterinarian-prescribed pet medication only"
+      ]
+    },
+    {
+      "id": "aspirin",
+      "name": "Aspirin",
+      "aliases": [
+        "aspirin",
+        "bayer",
+        "pepto bismol",
+        "pepto-bismol",
+        "bismuth subsalicylate",
+        "salicylate"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Salicylate (gastric ulceration, acid-base disruption, bleeding risk)",
+        "clinical_signs": "Vomiting, dark stool, rapid breathing, fever, bleeding disorders",
+        "action": "Never administer without exact veterinary dosing; call vet if accidental ingestion occurs."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Salicylates (extremely slow feline clearance — half-life ~38 hours)",
+        "clinical_signs": "Depression, vomiting, hyperthermia, respiratory alkalosis, fatal metabolic acidosis",
+        "action": "EMERGENCY — never give aspirin or Pepto-Bismol to cats; call vet immediately."
+      },
+      "safe_alternatives": [
+        "Veterinarian-prescribed pet medication only"
+      ]
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado (Skin, Pit & Leaves)",
+      "aliases": [
+        "avocado",
+        "guacamole",
+        "avocado pit",
+        "avocado skin"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Persin (concentrated in pit/skin/leaves) + high fat + major pit choking/obstruction hazard",
+        "clinical_signs": "Mild stomach upset or pancreatitis from flesh; intestinal blockage if pit swallowed",
+        "action": "Keep pits, skins, and guacamole (often has onion/garlic) strictly away; call vet if pit swallowed."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Persin in skin/pit and high fat content",
+        "clinical_signs": "Vomiting, diarrhea, pancreatitis risk",
+        "action": "Avoid offering avocado or guacamole to cats."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain cooked salmon"
+      ]
+    },
+    {
+      "id": "sago-palm",
+      "name": "Sago Palm (Cycas revoluta)",
+      "aliases": [
+        "sago palm",
+        "cycad",
+        "cycad palm",
+        "coontie palm",
+        "cardboard palm"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cycasin (especially concentrated in seeds/nuts, present in all parts)",
+        "clinical_signs": "Vomiting within 15 min-several hours, hemorrhagic diarrhea, jaundice, severe acute liver failure, seizures",
+        "action": "CRITICAL EMERGENCY — up to 50% mortality without immediate aggressive ER care."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cycasin hepatotoxin",
+        "clinical_signs": "Vomiting, lethargy, coagulopathy, acute liver failure",
+        "action": "CRITICAL EMERGENCY — remove from home completely and rush to ER if chewed."
+      },
+      "safe_alternatives": [
+        "Parlor palm (Chamaedorea elegans)",
+        "Areca palm",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "aloe",
+      "name": "Aloe Vera Plant",
+      "aliases": [
+        "aloe",
+        "aloe vera",
+        "aloe plant"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Saponins and anthraquinone glycosides in the latex layer beneath leaf rind",
+        "clinical_signs": "Vomiting, watery diarrhea, lethargy, mild tremors, red-tinted urine",
+        "action": "Keep plant out of reach; call vet if leaves are chewed (pure vet-formulated inner gel is different from raw leaf)."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Anthraquinone glycosides and saponins in leaf latex",
+        "clinical_signs": "Vomiting, diarrhea, lethargy, loss of appetite",
+        "action": "Move aloe plants out of cat reach and contact vet if vomiting persists."
+      },
+      "safe_alternatives": [
+        "Spider plant",
+        "Boston fern",
+        "Cat grass"
+      ]
+    },
+    {
+      "id": "pothos",
+      "name": "Pothos / Devil's Ivy",
+      "aliases": [
+        "pothos",
+        "devils ivy",
+        "devil's ivy",
+        "epipremnum",
+        "golden pothos",
+        "neon pothos"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Immediate oral burning/irritation, pawing at mouth, excessive drooling, vomiting, difficulty swallowing",
+        "action": "Rinse mouth gently with cool water and call vet if swelling or repeated vomiting occurs."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate raphides",
+        "clinical_signs": "Intense oral irritation, drooling, pawing at face, vomiting, tongue swelling",
+        "action": "Offer cool water/small lick of milk if tolerated and contact vet if breathing or swallowing seems labored."
+      },
+      "safe_alternatives": [
+        "Calathea",
+        "Spider plant",
+        "Peperomia",
+        "Parlor palm"
+      ]
+    },
+    {
+      "id": "monstera",
+      "name": "Monstera Deliciosa (Swiss Cheese Plant)",
+      "aliases": [
+        "monstera",
+        "monstera deliciosa",
+        "swiss cheese plant",
+        "split leaf philodendron"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Oral pain, intense drooling, vomiting, reduced appetite",
+        "action": "Keep out of reach; rinse mouth with cool water and consult vet if symptoms persist."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Mouth irritation, drooling, gagging, vomiting",
+        "action": "Keep elevated or replace with non-toxic foliage; consult vet if swelling appears."
+      },
+      "safe_alternatives": [
+        "Calathea rattlesnake plant",
+        "Parlor palm",
+        "Money tree (Pachira aquatica)"
+      ]
+    },
+    {
+      "id": "philodendron",
+      "name": "Philodendron",
+      "aliases": [
+        "philodendron",
+        "heartleaf philodendron",
+        "fiddle leaf philodendron"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Oral irritation, drooling, vomiting, swelling of lips/tongue",
+        "action": "Keep off low tables; rinse mouth and monitor closely."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Oral burning, excessive salivation, vomiting, decreased appetite",
+        "action": "Remove from cat-accessible shelves and consult vet if persistent vomiting."
+      },
+      "safe_alternatives": [
+        "Peperomia",
+        "Cast iron plant",
+        "Parlor palm"
+      ]
+    },
+    {
+      "id": "peace-lily",
+      "name": "Peace Lily (Spathiphyllum)",
+      "aliases": [
+        "peace lily",
+        "spathiphyllum",
+        "mauna loa"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals (distinct from true renal-toxic Lilium lilies)",
+        "clinical_signs": "Oral pain, pawing at mouth, drooling, vomiting",
+        "action": "Confirm plant is Spathiphyllum (not true Easter/Asiatic lily); rinse mouth and monitor."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals (oral/GI irritant; verify it is NOT a true Lilium species)",
+        "clinical_signs": "Drooling, mouth irritation, vomiting, decreased appetite",
+        "action": "Confirm species immediately to rule out true lily; rinse mouth and call vet if unsure."
+      },
+      "safe_alternatives": [
+        "White orchid (Phalaenopsis)",
+        "African violet",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "snake-plant",
+      "name": "Snake Plant (Sansevieria / Dracaena trifasciata)",
+      "aliases": [
+        "snake plant",
+        "sansevieria",
+        "mother in laws tongue",
+        "mother-in-law's tongue"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Saponins",
+        "clinical_signs": "Nausea, vomiting, diarrhea",
+        "action": "Keep out of chewing range; monitor hydration and call vet if repeated vomiting."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Saponins",
+        "clinical_signs": "Nausea, salivation, vomiting, loose stool",
+        "action": "Place out of reach or swap for non-toxic parlor palm."
+      },
+      "safe_alternatives": [
+        "Cast iron plant",
+        "Parlor palm",
+        "Ponytail palm"
+      ]
+    },
+    {
+      "id": "zz-plant",
+      "name": "ZZ Plant (Zamioculcas zamiifolia)",
+      "aliases": [
+        "zz plant",
+        "zamioculcas",
+        "zanzibar gem"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Oral irritation, drooling, stomach upset",
+        "action": "Keep out of reach of curious chewers."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Mouth pain, drooling, vomiting",
+        "action": "Place in pet-free room or swap for cast iron plant."
+      },
+      "safe_alternatives": [
+        "Cast iron plant",
+        "Peperomia",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "dieffenbachia",
+      "name": "Dieffenbachia (Dumb Cane)",
+      "aliases": [
+        "dieffenbachia",
+        "dumb cane"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals and proteolytic enzymes",
+        "clinical_signs": "Severe oral pain, swelling of lips/tongue, intense drooling, vomiting, potential airway irritation",
+        "action": "Rinse mouth gently and contact vet promptly if oral swelling appears."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals and proteolytic enzymes",
+        "clinical_signs": "Severe oral pain, swelling, heavy drooling, vomiting",
+        "action": "Keep completely out of homes with cats; call vet if chewed."
+      },
+      "safe_alternatives": [
+        "Calathea",
+        "Maranta (Prayer plant)",
+        "Parlor palm"
+      ]
+    },
+    {
+      "id": "tulip",
+      "name": "Tulips & Hyacinths (Especially Bulbs)",
+      "aliases": [
+        "tulip",
+        "tulips",
+        "tulip bulb",
+        "hyacinth",
+        "hyacinths",
+        "narcissus"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Tulipalin A & B / Lycorine (highest in bulbs)",
+        "clinical_signs": "Severe vomiting, profuse drooling, diarrhea, lethargy, cardiac/respiratory changes from bulbs",
+        "action": "Prevent digging up spring bulbs; call vet immediately if bulb is chewed or swallowed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Tulipalin A & B / Lycorine",
+        "clinical_signs": "Drooling, vomiting, diarrhea, depression",
+        "action": "Keep cut tulips and bulbs out of cat reach; contact vet if ingested."
+      },
+      "safe_alternatives": [
+        "Roses",
+        "Gerbera daisies",
+        "Snapdragons",
+        "Orchids"
+      ]
+    },
+    {
+      "id": "azalea",
+      "name": "Azalea & Rhododendron",
+      "aliases": [
+        "azalea",
+        "azaleas",
+        "rhododendron",
+        "rhododendrons"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Grayanotoxins (sodium channel disruption)",
+        "clinical_signs": "Vomiting, drooling, weakness, slow heart rate, low blood pressure, tremors, collapse",
+        "action": "EMERGENCY — ingesting even a few leaves can cause serious cardiac and neurologic toxicity."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Grayanotoxins",
+        "clinical_signs": "Vomiting, severe lethargy, bradycardia, hypotension, collapse",
+        "action": "EMERGENCY — seek veterinary care immediately if leaves or flowers are chewed."
+      },
+      "safe_alternatives": [
+        "Camellia",
+        "Hibiscus",
+        "Roses"
+      ]
+    },
+    {
+      "id": "oleander",
+      "name": "Oleander (Nerium oleander)",
+      "aliases": [
+        "oleander",
+        "nerium oleander"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardiac glycosides (oleandrin)",
+        "clinical_signs": "Severe vomiting, diarrhea, abnormal heart rhythms, hyperkalemia, collapse, fatal cardiac arrest",
+        "action": "CRITICAL EMERGENCY — every part (including dead leaves and water) is potently cardiotoxic."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardiac glycosides (oleandrin)",
+        "clinical_signs": "Vomiting, lethargy, dangerous arrhythmias, sudden collapse",
+        "action": "CRITICAL EMERGENCY — go to ER vet immediately."
+      },
+      "safe_alternatives": [
+        "Hibiscus",
+        "Butterfly bush",
+        "Camellia"
+      ]
+    },
+    {
+      "id": "lily-of-the-valley",
+      "name": "Lily of the Valley (Convallaria majalis)",
+      "aliases": [
+        "lily of the valley",
+        "convallaria"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardenolides (cardiac glycosides)",
+        "clinical_signs": "Vomiting, slow/irregular heartbeat, severe drop in blood pressure, disorientation, seizures",
+        "action": "CRITICAL EMERGENCY — immediate ER cardiac monitoring required."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardenolides (cardiac glycosides)",
+        "clinical_signs": "Vomiting, arrhythmias, lethargy, seizures",
+        "action": "CRITICAL EMERGENCY — seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "African violet",
+        "Phalaenopsis orchid"
+      ]
+    },
+    {
+      "id": "poinsettia",
+      "name": "Poinsettia",
+      "aliases": [
+        "poinsettia",
+        "poinsettias"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Irritating milky diterpenoid euphorbol sap (mild-to-moderate, rarely fatal)",
+        "clinical_signs": "Mouth irritation, drooling, occasional mild vomiting",
+        "action": "Keep out of reach; rinse mouth and monitor, call vet if vomiting continues."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Irritating milky sap",
+        "clinical_signs": "Oral irritation, drooling, mild vomiting",
+        "action": "Place out of reach; monitor for GI upset."
+      },
+      "safe_alternatives": [
+        "Christmas cactus (Schlumbergera)",
+        "Boston fern"
+      ]
+    },
+    {
+      "id": "mistletoe",
+      "name": "Mistletoe & Holly",
+      "aliases": [
+        "mistletoe",
+        "holly",
+        "holly berries",
+        "american mistletoe",
+        "european mistletoe"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Phoratoxin/viscotoxin (mistletoe) or saponins (holly)",
+        "clinical_signs": "Vomiting, diarrhea, abdominal pain, low blood pressure or slow heart rate in large ingestions",
+        "action": "Keep holiday garlands well above pet reach; call vet if berries or leaves are eaten."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Phoratoxin / saponins",
+        "clinical_signs": "Drooling, vomiting, diarrhea, lethargy",
+        "action": "Avoid live mistletoe/holly in cat households; consult vet if ingested."
+      },
+      "safe_alternatives": [
+        "Silk botanical garlands",
+        "Rosemary sprigs"
+      ]
+    },
+    {
+      "id": "english-ivy",
+      "name": "English Ivy (Hedera helix)",
+      "aliases": [
+        "english ivy",
+        "hedera helix",
+        "ivy"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Triterpenoid saponins (foliage more toxic than berries)",
+        "clinical_signs": "Vomiting, abdominal pain, hypersalivation, diarrhea",
+        "action": "Keep trailing vines out of reach; consult vet if large amounts chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Triterpenoid saponins",
+        "clinical_signs": "Drooling, vomiting, diarrhea, mouth discomfort",
+        "action": "Replace with pet-safe Boston fern or Swedish ivy."
+      },
+      "safe_alternatives": [
+        "Boston fern",
+        "Spider plant",
+        "Peperomia"
+      ]
+    },
+    {
+      "id": "jade-plant",
+      "name": "Jade Plant (Crassula ovata)",
+      "aliases": [
+        "jade plant",
+        "crassula",
+        "crassula ovata",
+        "money plant jade"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Unknown toxic principle in Crassula species",
+        "clinical_signs": "Vomiting, depression, uncoordinated gait (ataxia)",
+        "action": "Keep out of reach; contact veterinarian if ingested."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Unknown toxic principle in Crassula species",
+        "clinical_signs": "Vomiting, lethargy, weakness, slow heart rate",
+        "action": "Keep strictly out of cat areas; consult vet if chewed."
+      },
+      "safe_alternatives": [
+        "Haworthia (zebra succulent)",
+        "Echeveria",
+        "Burro's tail"
+      ]
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus & Eucalyptus Essential Oil",
+      "aliases": [
+        "eucalyptus",
+        "eucalyptus oil",
+        "eucalyptus leaves"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Eucalyptol (1,8-cineole) essential oil",
+        "clinical_signs": "Salivation, vomiting, diarrhea, weakness, depression",
+        "action": "Never diffuse concentrated eucalyptus oil in closed rooms with pets or let pets chew stems."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Eucalyptol (cats cannot metabolize essential oil terpenes/phenols)",
+        "clinical_signs": "Drooling, ataxia, vomiting, tremors, respiratory irritation, liver injury",
+        "action": "Avoid eucalyptus leaves and essential oil diffusers around cats."
+      },
+      "safe_alternatives": [
+        "Fresh rosemary",
+        "Catnip",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "tea-tree-oil",
+      "name": "Tea Tree Oil (Melaleuca)",
+      "aliases": [
+        "tea tree oil",
+        "tea tree",
+        "melaleuca",
+        "melaleuca oil",
+        "essential oils"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Terpenes (toxic both orally and absorbed through skin)",
+        "clinical_signs": "Ataxia, weakness, tremors, hypothermia, drooling, liver toxicity, coma",
+        "action": "EMERGENCY — wash skin with mild dish soap if topical exposure and contact vet immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Terpenes (rapid percutaneous absorption + poor feline hepatic clearance)",
+        "clinical_signs": "Severe tremors, wobbliness, hypothermia, hypersalivation, acute liver failure",
+        "action": "CRITICAL EMERGENCY — never apply tea tree oil to cats; wash off and go to ER."
+      },
+      "safe_alternatives": [
+        "Veterinarian-approved oatmeal shampoo",
+        "Organic unscented paw balm"
+      ]
+    },
+    {
+      "id": "fiddle-leaf-fig",
+      "name": "Fiddle-Leaf Fig & Rubber Plant (Ficus)",
+      "aliases": [
+        "fiddle leaf fig",
+        "fiddle-leaf fig",
+        "ficus",
+        "rubber plant",
+        "weeping fig"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Ficin proteolytic enzyme and insoluble calcium oxalates in sap",
+        "clinical_signs": "Oral irritation, drooling, vomiting, mild skin irritation",
+        "action": "Keep off floor level or block soil/stems from chewing."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Ficin sap enzyme and calcium oxalates",
+        "clinical_signs": "Drooling, pawing at mouth, vomiting, GI discomfort",
+        "action": "Keep out of reach or switch to parlor palm."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Money tree (Pachira aquatica)",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "spider-plant",
+      "name": "Spider Plant (Chlorophytum comosum)",
+      "aliases": [
+        "spider plant",
+        "airplane plant",
+        "chlorophytum"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic ASPCA listed)",
+        "clinical_signs": "None expected (excessive nibbling of any fibrous leaf may cause mild hairball/stomach tickle)",
+        "action": "Safe houseplant for dog homes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (mildly enticing to cats, non-toxic)",
+        "clinical_signs": "Non-toxic; heavy grazing can occasionally cause mild vomit of grass-like fiber",
+        "action": "Safe for cat homes — hang high if you want leaves to stay intact."
+      },
+      "safe_alternatives": [
+        "Cat grass (oat/wheat/barley)",
+        "Boston fern",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "boston-fern",
+      "name": "Boston Fern (Nephrolepis exaltata)",
+      "aliases": [
+        "boston fern",
+        "sword fern",
+        "fern"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Pet-safe indoor greenery choice (note: avoid asparagus fern, which IS toxic)."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe indoor fern for cats (verify it is true Boston fern, not asparagus fern)."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Calathea",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "calathea",
+      "name": "Calathea & Prayer Plant (Maranta)",
+      "aliases": [
+        "calathea",
+        "prayer plant",
+        "maranta",
+        "rattlesnake plant",
+        "peacock plant"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Excellent non-toxic ornamental foliage for dog households."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Excellent non-toxic indoor plant for cat households."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Peperomia",
+        "African violet"
+      ]
+    },
+    {
+      "id": "parlor-palm",
+      "name": "Parlor Palm (Chamaedorea elegans)",
+      "aliases": [
+        "parlor palm",
+        "neanthe bella palm",
+        "areca palm",
+        "bamboo palm"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe palm alternative to toxic sago palms."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe indoor palm for cats."
+      },
+      "safe_alternatives": [
+        "Calathea",
+        "Boston fern",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "orchid",
+      "name": "Phalaenopsis Orchid (Moth Orchid)",
+      "aliases": [
+        "orchid",
+        "orchids",
+        "moth orchid",
+        "phalaenopsis"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe flowering indoor plant for dogs."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe flowering indoor alternative to deadly lilies for cat homes."
+      },
+      "safe_alternatives": [
+        "African violet",
+        "Roses (thornless)",
+        "Sunflowers"
+      ]
+    },
+    {
+      "id": "roses",
+      "name": "Roses (True Rosa Species)",
+      "aliases": [
+        "rose",
+        "roses",
+        "rose petals"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic; watch for sharp thorns and florist preservatives)",
+        "clinical_signs": "Thorn puncture risk only",
+        "action": "Trim thorns and keep florist preservative water away."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic; remove thorns and check bouquet has ZERO lilies mixed in)",
+        "clinical_signs": "Thorn scratch risk only",
+        "action": "Safe cut flower for cats — always inspect mixed bouquets for hidden lilies."
+      },
+      "safe_alternatives": [
+        "Sunflowers",
+        "Orchids",
+        "Snapdragons"
+      ]
+    },
+    {
+      "id": "catnip",
+      "name": "Catnip & Cat Grass",
+      "aliases": [
+        "catnip",
+        "cat grass",
+        "wheatgrass",
+        "nepeta cataria",
+        "silvervine"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (mildly calming in dogs)",
+        "clinical_signs": "None expected",
+        "action": "Safe in small amounts."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Nepetalactone (benign euphoric herb)",
+        "clinical_signs": "Playful rolling, sniffing, calm relaxation; overeating can cause brief mild GI upset",
+        "action": "Safe enrichment herb for indoor cats."
+      },
+      "safe_alternatives": [
+        "Silvervine sticks",
+        "Fresh oat grass"
+      ]
+    },
+    {
+      "id": "marijuana",
+      "name": "Cannabis / Marijuana / THC Edibles",
+      "aliases": [
+        "marijuana",
+        "cannabis",
+        "weed",
+        "thc",
+        "edibles",
+        "pot brownie",
+        "cbd with thc",
+        "hemp joint"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Delta-9-THC (dogs have high density of CB1 brain receptors)",
+        "clinical_signs": "Static ataxia (swaying), urinary dribbling, extreme sensitivity to sound/light, dilated pupils, slow heart rate, hypothermia, coma",
+        "action": "Seek veterinary evaluation promptly — especially for edibles containing chocolate or xylitol."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Delta-9-THC",
+        "clinical_signs": "Lethargy, uncoordinated gait, dilated pupils, vocalization, vomiting, bradycardia",
+        "action": "Contact veterinarian immediately; keep all smoke, vapes, and edibles sealed away."
+      },
+      "safe_alternatives": [
+        "Veterinarian-recommended calming supplements",
+        "Calming donut bed"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "name": "Alcohol (Beer, Wine, Liquor, Raw Yeast Dough)",
+      "aliases": [
+        "alcohol",
+        "beer",
+        "wine",
+        "liquor",
+        "vodka",
+        "whiskey",
+        "rum",
+        "yeast dough",
+        "raw bread dough",
+        "bread dough"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ethanol (plus CO2 gastric bloat expansion from raw yeast dough)",
+        "clinical_signs": "Disorientation, vomiting, severe lethargy, hypoglycemia, hypothermia, respiratory depression, painful bloated belly (dough)",
+        "action": "EMERGENCY — seek ER vet care immediately for alcohol or raw yeast dough ingestion."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ethanol",
+        "clinical_signs": "Ataxia, vomiting, coma, dangerous drop in blood sugar and body temperature",
+        "action": "EMERGENCY — even small licks of spirits or mixed drinks require immediate veterinary assessment."
+      },
+      "safe_alternatives": [
+        "Fresh filtered water",
+        "Unsalted bone broth (onion/garlic-free)"
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee, Espresso, Tea & Energy Drinks (Caffeine)",
+      "aliases": [
+        "coffee",
+        "coffee grounds",
+        "espresso",
+        "caffeine",
+        "tea",
+        "matcha",
+        "energy drink",
+        "red bull",
+        "cola",
+        "soda"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Caffeine (methylxanthine stimulant)",
+        "clinical_signs": "Restlessness, rapid breathing, heart palpitations, muscle tremors, vomiting, seizures",
+        "action": "Contact vet immediately, especially if coffee grounds, beans, or diet pills were eaten."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Caffeine",
+        "clinical_signs": "Agitation, vomiting, tachycardia, tremors, collapse",
+        "action": "Seek prompt veterinary care."
+      },
+      "safe_alternatives": [
+        "Fresh running water from ceramic fountain"
+      ]
+    },
+    {
+      "id": "cooked-bones",
+      "name": "Cooked Bones (Chicken, Turkey, Rib, Pork)",
+      "aliases": [
+        "cooked bones",
+        "chicken bones",
+        "turkey bones",
+        "rib bones",
+        "pork bones",
+        "t-bone",
+        "steak bone"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Mechanical hazard — cooking makes bones brittle so they splinter into sharp shards",
+        "clinical_signs": "Choking, mouth lacerations, vomiting, bloody stool, painful abdomen, intestinal perforation",
+        "action": "Never feed cooked bones. If swallowed, monitor closely and call vet immediately if retching, vomiting, or lethargy appears."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Splintering bone shards (choking and GI perforation hazard)",
+        "clinical_signs": "Gagging, drooling, vomiting, abdominal pain",
+        "action": "Keep trash lids locked after poultry meals; call vet if ingested."
+      },
+      "safe_alternatives": [
+        "Single-ingredient freeze-dried chicken or salmon",
+        "Vet-approved dental chews"
+      ]
+    },
+    {
+      "id": "corn-cob",
+      "name": "Corn on the Cob (Corn Cobs)",
+      "aliases": [
+        "corn cob",
+        "corn cobs",
+        "corn on the cob"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Indigestible foreign-body intestinal obstruction hazard (plain kernels off the cob are safe)",
+        "clinical_signs": "Vomiting, refusal to eat, abdominal pain, straining to defecate, lethargy",
+        "action": "EMERGENCY if swallowed whole or in chunks — corn cobs frequently require endoscopic or surgical removal."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Choking/obstruction risk if chewed",
+        "clinical_signs": "Gagging or GI upset",
+        "action": "Discard cobs in a latched bin; plain kernels in tiny amounts are non-toxic."
+      },
+      "safe_alternatives": [
+        "Plain cooked corn kernels (off cob, unbuttered)",
+        "Green beans",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apples (Flesh — Remove Core & Seeds)",
+      "aliases": [
+        "apple",
+        "apples",
+        "apple slices",
+        "apple seeds"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Flesh is safe and crisp; seeds contain trace amygdalin (cyanogenic glycoside) and core is a choking hazard",
+        "clinical_signs": "None when served sliced without core/seeds",
+        "action": "Wash, core, and slice thinly before serving as a crunchy treat."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in peeled flesh (avoid core/seeds)",
+        "clinical_signs": "Most cats ignore sweet fruit; small bite is non-toxic",
+        "action": "Safe in tiny seedless pieces if curious."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Cucumber slices",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "blueberries",
+      "name": "Blueberries",
+      "aliases": [
+        "blueberry",
+        "blueberries"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None — antioxidant-rich low-calorie training treat",
+        "clinical_signs": "None expected",
+        "action": "Serve fresh or frozen plain in moderation (10% treat rule)."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe to offer 1-2 mashed or whole berries occasionally."
+      },
+      "safe_alternatives": [
+        "Strawberries",
+        "Raspberries",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "strawberries",
+      "name": "Strawberries",
+      "aliases": [
+        "strawberry",
+        "strawberries"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic; natural sugars — feed in moderation)",
+        "clinical_signs": "None expected in moderate portions",
+        "action": "Remove green stems and slice into bite-size pieces."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain portions."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Watermelon (seedless)"
+      ]
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon (Seedless Flesh Only)",
+      "aliases": [
+        "watermelon",
+        "melon"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Flesh is safe & hydrating; remove rind and black seeds (GI blockage risk)",
+        "clinical_signs": "None when rind and seeds are removed",
+        "action": "Serve chilled seedless cubes on hot walk days."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in seedless flesh",
+        "clinical_signs": "None expected",
+        "action": "Small seedless cube is safe for hydration."
+      },
+      "safe_alternatives": [
+        "Cantaloupe (no rind)",
+        "Cucumber",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "cantaloupe",
+      "name": "Cantaloupe & Honeydew Melon",
+      "aliases": [
+        "cantaloupe",
+        "honeydew",
+        "muskmelon"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None in rindless seedless flesh (high natural sugar for diabetic pets)",
+        "clinical_signs": "None in small treats",
+        "action": "Remove rind and seeds; feed small cubes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (many cats enjoy cantaloupe aroma)",
+        "clinical_signs": "None in small amounts",
+        "action": "Offer small seedless pieces without rind."
+      },
+      "safe_alternatives": [
+        "Watermelon",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "Bananas",
+      "aliases": [
+        "banana",
+        "bananas"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Flesh is safe (high sugar/potassium — treat only); peel is tough to digest",
+        "clinical_signs": "Mild constipation or weight gain only if overfed",
+        "action": "Peel and offer 2-4 thin coins as an occasional treat."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in peeled flesh",
+        "clinical_signs": "Mild GI upset if too much sugar",
+        "action": "Safe in tiny bites occasionally."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Plain pumpkin puree"
+      ]
+    },
+    {
+      "id": "pumpkin",
+      "name": "Plain Cooked Pumpkin (100% Puree — NOT Pie Filling)",
+      "aliases": [
+        "pumpkin",
+        "pumpkin puree",
+        "canned pumpkin",
+        "pumpkin pie filling"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain pumpkin is safe & fiber-rich; WARNING: pumpkin pie filling often contains nutmeg/xylitol (TOXIC)",
+        "clinical_signs": "Supports firm healthy digestion in modest spoonfuls",
+        "action": "Check label reads '100% pure pumpkin' with zero spices or sweeteners."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain 100% pumpkin is safe & helpful for fiber/hairballs; never spiced pie filling",
+        "clinical_signs": "Gentle digestive fiber support (1/2 to 1 tsp)",
+        "action": "Serve plain unsweetened puree only."
+      },
+      "safe_alternatives": [
+        "Plain steamed sweet potato",
+        "Plain cooked zucchini"
+      ]
+    },
+    {
+      "id": "sweet-potato",
+      "name": "Plain Cooked Sweet Potato",
+      "aliases": [
+        "sweet potato",
+        "sweet potatoes",
+        "yam",
+        "yams"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Cooked peeled flesh is safe; avoid raw sweet potato (hard to digest/choking) and butter/marshmallows",
+        "clinical_signs": "None expected when cooked plain",
+        "action": "Bake or steam plain without salt, nutmeg, or butter."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None when cooked plain (cats are obligate carnivores — tiny bite only)",
+        "clinical_signs": "None in tiny plain amounts",
+        "action": "Safe in tiny plain cooked amounts."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "carrots",
+      "name": "Carrots (Raw or Steamed)",
+      "aliases": [
+        "carrot",
+        "carrots",
+        "baby carrots"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None — low-calorie crunchy snack",
+        "clinical_signs": "Cut into appropriate sizes to prevent gulping/choking",
+        "action": "Serve raw sticks, chilled chunks, or steamed coins."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (serve cooked & soft — raw carrots pose choking risk for cats)",
+        "clinical_signs": "None when lightly steamed and diced",
+        "action": "Offer plain steamed diced pieces only."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Cucumber",
+        "Zucchini"
+      ]
+    },
+    {
+      "id": "green-beans",
+      "name": "Plain Green Beans",
+      "aliases": [
+        "green beans",
+        "green bean",
+        "string beans"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (avoid canned beans with heavy salt or garlic/onion seasoning)",
+        "clinical_signs": "None expected",
+        "action": "Great low-calorie crunchy topper fresh, frozen, or steamed plain."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None when plain and unsalted",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain steamed pieces."
+      },
+      "safe_alternatives": [
+        "Carrots",
+        "Zucchini",
+        "Broccoli florets"
+      ]
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumbers",
+      "aliases": [
+        "cucumber",
+        "cucumbers"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (avoid pickled cucumbers — high salt, vinegar, garlic/onion)",
+        "clinical_signs": "None expected",
+        "action": "Serve fresh plain slices for crisp low-calorie crunch."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (plain fresh cucumber only)",
+        "clinical_signs": "None expected",
+        "action": "Safe peeled bite-size slice."
+      },
+      "safe_alternatives": [
+        "Zucchini",
+        "Watermelon"
+      ]
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini & Yellow Squash",
+      "aliases": [
+        "zucchini",
+        "yellow squash",
+        "courgette"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (plain raw or steamed; discard unusually bitter homegrown squash)",
+        "clinical_signs": "None expected",
+        "action": "Serve plain steamed or thinly sliced."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None when cooked plain",
+        "clinical_signs": "None expected",
+        "action": "Safe in small plain cooked bites."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Steamed green beans"
+      ]
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "aliases": [
+        "broccoli",
+        "broccoli florets"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Isothiocyanates in florets can irritate stomach if >10% of daily diet; tough stalks pose choking hazard",
+        "clinical_signs": "Gas or mild gastric irritation if overfed",
+        "action": "Offer small plain steamed florets sparingly (<10% daily calories)."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in tiny plain steamed pieces",
+        "clinical_signs": "Mild gas if overfed",
+        "action": "Serve a tiny steamed floret plain occasionally."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Carrots",
+        "Zucchini"
+      ]
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "aliases": [
+        "spinach",
+        "baby spinach"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "High oxalic acid (can interfere with calcium absorption or aggravate calcium oxalate bladder stones)",
+        "clinical_signs": "Safe in tiny occasional amounts; avoid in dogs with kidney or urinary stone history",
+        "action": "Offer sparingly or prefer lower-oxalate veggies like green beans."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Oxalates (avoid in cats prone to urinary crystals/stones)",
+        "clinical_signs": "Urinary stone risk if fed regularly",
+        "action": "Skip for cats with urinary history; offer cat grass instead."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Plain cucumber",
+        "Cat grass"
+      ]
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "aliases": [
+        "celery",
+        "celery sticks"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (remove fibrous strings & cut small for toy dogs)",
+        "clinical_signs": "Choking risk only if fed in long stringy stalks",
+        "action": "Chop into small plain bite-size crescents."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (plain chopped)",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain bites."
+      },
+      "safe_alternatives": [
+        "Cucumber",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "peas",
+      "name": "Green Peas (Snap, Snow, Garden)",
+      "aliases": [
+        "peas",
+        "green peas",
+        "snap peas",
+        "snow peas",
+        "sugar snap peas"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (avoid salted canned peas; consult vet if dog has kidney disease due to purines)",
+        "clinical_signs": "None in healthy dogs",
+        "action": "Serve fresh, thawed frozen, or steamed plain."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in small plain cooked amounts",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain portions."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "salmon",
+      "name": "Plain Cooked Salmon",
+      "aliases": [
+        "salmon",
+        "cooked salmon",
+        "freeze dried salmon",
+        "raw salmon"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Cooked boneless salmon is safe & omega-3 rich; NEVER feed raw Pacific salmon (Neorickettsia helminthoeca salmon poisoning disease)",
+        "clinical_signs": "Raw Pacific salmon causes fatal fluke-borne fever & bloody diarrhea",
+        "action": "Always cook thoroughly (145F) and debone, or choose inspected freeze-dried treats."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked boneless salmon is safe; avoid raw fish (thiaminase & parasites) and seasoned/smoked lox",
+        "clinical_signs": "None when cooked plain and boneless",
+        "action": "Serve small plain cooked flakes or freeze-dried single-ingredient salmon treats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried wild Alaskan salmon treats",
+        "Plain cooked cod",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": "Plain Cooked Boneless Chicken",
+      "aliases": [
+        "chicken",
+        "boiled chicken",
+        "cooked chicken",
+        "chicken breast",
+        "rotisserie chicken"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain boneless skinless cooked chicken is safe; avoid cooked bones, heavy skin fat, and garlic/onion rotisserie rubs",
+        "clinical_signs": "None when plain, boneless, and unseasoned",
+        "action": "Boil or bake plain boneless chicken breast for gentle digestion or training."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain boneless cooked chicken is an ideal lean protein treat (no garlic/onion seasoning)",
+        "clinical_signs": "None when plain and unseasoned",
+        "action": "Serve shredded plain cooked chicken or single-ingredient freeze-dried chicken."
+      },
+      "safe_alternatives": [
+        "Freeze-dried chicken breast bites",
+        "Plain cooked turkey breast"
+      ]
+    },
+    {
+      "id": "turkey",
+      "name": "Plain Cooked Boneless Turkey Breast",
+      "aliases": [
+        "turkey",
+        "cooked turkey",
+        "turkey breast",
+        "thanksgiving turkey",
+        "turkey skin"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain white meat without skin, bones, or garlic/onion brine is safe; fatty skin triggers pancreatitis",
+        "clinical_signs": "None when lean, boneless, and unseasoned",
+        "action": "Trim skin and bones; verify no garlic/onion rub was used."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Lean unseasoned white meat is safe; avoid seasoned holiday skin and gravy",
+        "clinical_signs": "None when plain and boneless",
+        "action": "Serve plain white meat only."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "beef",
+      "name": "Plain Cooked Lean Beef",
+      "aliases": [
+        "beef",
+        "steak",
+        "ground beef"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked lean beef (no onions, garlic, heavy butter, or cooked bones) is safe",
+        "clinical_signs": "Fatty trimmings can cause pancreatitis",
+        "action": "Trim visible fat and cook plain without seasoning."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked lean beef is safe as an occasional treat",
+        "clinical_signs": "None when plain and fully cooked",
+        "action": "Serve tiny plain cooked bites without seasoning."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "eggs",
+      "name": "Plain Cooked Eggs",
+      "aliases": [
+        "egg",
+        "eggs",
+        "scrambled eggs",
+        "boiled egg",
+        "raw egg"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Fully cooked plain eggs are safe; raw egg whites contain avidin and Salmonella risk",
+        "clinical_signs": "None when cooked plain without butter/onion/salt",
+        "action": "Serve hard-boiled or dry-scrambled plain."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Fully cooked plain eggs are safe in small treats; avoid raw eggs",
+        "clinical_signs": "None in small plain cooked portions",
+        "action": "Offer a spoonful of plain cooked scrambled egg occasionally."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Plain cooked salmon"
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Plain Cooked White or Brown Rice",
+      "aliases": [
+        "rice",
+        "white rice",
+        "brown rice",
+        "steamed rice"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None — classic bland diet companion with boiled chicken",
+        "clinical_signs": "None expected",
+        "action": "Cook plain in water with zero salt, butter, or garlic."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (small bland spoonful only; cats need animal protein)",
+        "clinical_signs": "None in small plain amounts",
+        "action": "Safe in tiny plain cooked amounts during vet-directed bland diets."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Boiled chicken breast"
+      ]
+    },
+    {
+      "id": "oatmeal",
+      "name": "Plain Cooked Oatmeal",
+      "aliases": [
+        "oatmeal",
+        "oats",
+        "rolled oats"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None when cooked plain in water (NEVER instant packets with xylitol, raisins, or cinnamon/sugar)",
+        "clinical_signs": "None expected",
+        "action": "Serve plain lukewarm cooked oats in modest portions."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in tiny plain water-cooked tastes",
+        "clinical_signs": "None expected",
+        "action": "Plain cooked oats only, no milk or sweeteners."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain rice"
+      ]
+    },
+    {
+      "id": "peanut-butter",
+      "name": "Plain Unsweetened Peanut Butter (Xylitol-Free)",
+      "aliases": [
+        "peanut butter",
+        "peanuts",
+        "unsalted peanuts"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe ONLY when 100% free of xylitol/birch sugar; high calorie/fat — small spoonfuls",
+        "clinical_signs": "WARNING: Always read ingredient label for xylitol before every new jar",
+        "action": "Verify label lists only peanuts (and optional trace salt), zero xylitol."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High fat, sticky choking hazard, and zero nutritional value for cats (verify xylitol-free)",
+        "clinical_signs": "Sticky palate discomfort or GI upset",
+        "action": "Skip peanut butter for cats; use freeze-dried fish or chicken instead."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Freeze-dried chicken treats"
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Plain Low-Fat Cheese (Cheddar, Mozzarella, Cottage)",
+      "aliases": [
+        "cheese",
+        "cheddar",
+        "mozzarella",
+        "cottage cheese",
+        "string cheese",
+        "cream cheese"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Lactose & fat (avoid blue cheese — roquefortine C mycotoxin is TOXIC; avoid garlic/herb cheeses)",
+        "clinical_signs": "Gas, soft stool, or pancreatitis in lactose-intolerant or fat-sensitive dogs",
+        "action": "Use tiny plain low-fat cubes for pill pockets only if your dog tolerates dairy; never feed blue cheese."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Most adult cats are lactose intolerant (and blue cheese is toxic)",
+        "clinical_signs": "Diarrhea, cramping, vomiting",
+        "action": "Avoid regular dairy; stick to tiny lactose-free vet pill treats."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "milk",
+      "name": "Cow's Milk & Ice Cream",
+      "aliases": [
+        "milk",
+        "dairy",
+        "ice cream",
+        "whipped cream",
+        "cream",
+        "half and half"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Lactose + high fat/sugar (check ice cream for chocolate, macadamia, or xylitol)",
+        "clinical_signs": "Gas, diarrhea, vomiting",
+        "action": "Offer plain water instead; tiny taste of plain unsweetened yogurt is better tolerated."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Adult cats lack lactase enzyme despite classic cartoons",
+        "clinical_signs": "Diarrhea, bloating, vomiting",
+        "action": "Skip cow's milk; offer fresh circulating water or vet-formulated cat milk."
+      },
+      "safe_alternatives": [
+        "Fresh filtered water",
+        "Unsalted pet-safe bone broth"
+      ]
+    },
+    {
+      "id": "yogurt",
+      "name": "Plain Unsweetened Greek Yogurt",
+      "aliases": [
+        "yogurt",
+        "greek yogurt",
+        "plain yogurt"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe ONLY if 100% plain unsweetened and xylitol-free (lower lactose than milk)",
+        "clinical_signs": "Mild loose stool in severely lactose-intolerant dogs",
+        "action": "Double-check zero xylitol/artificial sweeteners; offer 1-2 tsp as a topper."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Lower lactose than milk, still may upset lactose-intolerant cats",
+        "clinical_signs": "Soft stool if sensitive",
+        "action": "Offer at most a tiny fingertip lick of plain xylitol-free yogurt."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter, Bacon Grease & Fried Foods",
+      "aliases": [
+        "butter",
+        "bacon",
+        "bacon grease",
+        "fried chicken",
+        "french fries",
+        "ham",
+        "sausage",
+        "hot dog",
+        "pepperoni"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Very high saturated fat and sodium (leading trigger of acute canine pancreatitis)",
+        "clinical_signs": "Vomiting, hunched painful belly, diarrhea, dehydration, acute pancreatitis",
+        "action": "Avoid fatty meats and table grease completely; contact vet if vomiting repeatedly."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Excessive fat, sodium, and nitrates/spices",
+        "clinical_signs": "Vomiting, diarrhea, pancreatitis risk",
+        "action": "Keep fatty cured meats off cat plates."
+      },
+      "safe_alternatives": [
+        "Plain boiled chicken breast",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "tuna",
+      "name": "Canned Tuna (Plain in Water)",
+      "aliases": [
+        "tuna",
+        "canned tuna",
+        "tuna fish",
+        "sushi"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "High mercury with frequent feeding; avoid oil-packed or seasoned tuna",
+        "clinical_signs": "Safe as a rare tiny flake; chronic heavy tuna causes mercury accumulation",
+        "action": "Offer plain water-packed tuna only as a very occasional bite."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Frequent human canned tuna risks mercury buildup, steatitis (vitamin E deficiency), and food addiction",
+        "clinical_signs": "Nutrient imbalance if fed as a main meal",
+        "action": "Limit to an occasional teaspoon of plain water-packed tuna; feed complete feline diets."
+      },
+      "safe_alternatives": [
+        "Freeze-dried wild Alaskan salmon",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "shrimp",
+      "name": "Plain Cooked Peeled Shrimp",
+      "aliases": [
+        "shrimp",
+        "prawns",
+        "cooked shrimp"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe when fully cooked, peeled, deveined, tail removed, and unseasoned (avoid raw shellfish)",
+        "clinical_signs": "None in small plain treats",
+        "action": "Remove shell/tail and avoid garlic butter completely."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe when fully cooked, peeled, tail-off, and completely unseasoned",
+        "clinical_signs": "None in tiny plain bites",
+        "action": "Offer 1 plain cooked tail-off shrimp as a rare treat."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Ripe Red Tomato (Avoid Green Parts & Vines)",
+      "aliases": [
+        "tomato",
+        "tomatoes",
+        "cherry tomatoes",
+        "tomato plant",
+        "green tomato",
+        "tomato sauce",
+        "ketchup",
+        "marinara"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Solanine/tomatine concentrated in green stems, leaves, and unripe green tomatoes; sauces often have onion/garlic",
+        "clinical_signs": "Ripe plain red flesh is mildly safe; green plant parts cause drooling, weakness, GI upset",
+        "action": "Keep dogs out of tomato garden vines and never share marinara/ketchup."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Solanine in green stems/leaves and unripe fruit; onion/garlic in sauces",
+        "clinical_signs": "GI upset, hypersalivation if vines chewed",
+        "action": "Block access to garden vines and cooked tomato sauces."
+      },
+      "safe_alternatives": [
+        "Plain cucumber",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "potato-raw",
+      "name": "Raw Potatoes & Green Potato Skins",
+      "aliases": [
+        "raw potato",
+        "raw potatoes",
+        "green potato",
+        "potato peels",
+        "potato plant"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Solanine glycoalkaloid in raw/green skins and sprouts (plain peeled cooked potato is safe)",
+        "clinical_signs": "Vomiting, diarrhea, lethargy, confusion, slow heart rate",
+        "action": "Keep raw/green potatoes and peelings out of reach; only plain fully cooked peeled potato is acceptable."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Solanine in raw/green potatoes and skins",
+        "clinical_signs": "GI upset, lethargy, neurologic signs if large amount",
+        "action": "Keep raw peels in sealed trash."
+      },
+      "safe_alternatives": [
+        "Plain cooked sweet potato",
+        "Plain pumpkin puree"
+      ]
+    },
+    {
+      "id": "mushrooms-wild",
+      "name": "Wild Mushrooms",
+      "aliases": [
+        "wild mushroom",
+        "wild mushrooms",
+        "toadstool",
+        "backyard mushroom",
+        "foraged mushroom",
+        "mushrooms"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Amatoxins, muscarine, ibotenic acid, or gyromitrin (species vary from GI irritant to fatal liver failure)",
+        "clinical_signs": "Vomiting, profuse drooling, ataxia, seizures, delayed acute liver and kidney failure",
+        "action": "EMERGENCY — photograph the mushroom and take dog + sample to ER vet immediately. (Plain washed grocery white button mushrooms are non-toxic.)"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Amatoxins / muscarine in wild species",
+        "clinical_signs": "Vomiting, drooling, tremors, liver failure",
+        "action": "EMERGENCY — bring sample and seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "Plain cooked zucchini",
+        "Plain green beans"
+      ]
+    },
+    {
+      "id": "cherries",
+      "name": "Cherries (Pits, Stems & Leaves)",
+      "aliases": [
+        "cherry",
+        "cherries",
+        "cherry pit",
+        "cherry pits",
+        "maraschino cherries"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cyanogenic glycosides in pits, stems, and leaves + pit choking/obstruction hazard",
+        "clinical_signs": "Dilated pupils, bright red gums, labored breathing, shock (cyanide), or GI obstruction",
+        "action": "Keep whole cherries and yard cherry trees out of reach; call vet if multiple pits chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cyanogenic glycosides in pits, stems, and leaves",
+        "clinical_signs": "Dilated pupils, breathing difficulty, GI upset",
+        "action": "Avoid sharing cherries with cats."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Seedless watermelon"
+      ]
+    },
+    {
+      "id": "stone-fruits",
+      "name": "Peaches, Plums, Apricots & Nectarines (Pits)",
+      "aliases": [
+        "peach",
+        "peaches",
+        "peach pit",
+        "plum",
+        "plums",
+        "apricot",
+        "nectarine",
+        "mango pit"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Pits contain cyanogenic glycosides and cause severe choking/intestinal blockage (plain ripe flesh only is safe)",
+        "clinical_signs": "Intestinal obstruction (vomiting, abdominal pain) if pit swallowed",
+        "action": "Always pit and slice ripe fresh fruit; avoid syrupy canned fruit."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Cyanogenic pits and high fruit sugar",
+        "clinical_signs": "GI upset or obstruction risk from pit",
+        "action": "Keep pits away; plain ripe flesh offers no feline benefit."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Peeled apple slice (no seeds)"
+      ]
+    },
+    {
+      "id": "citrus",
+      "name": "Lemons, Limes, Grapefruit & Orange Peels",
+      "aliases": [
+        "lemon",
+        "lemons",
+        "lime",
+        "limes",
+        "grapefruit",
+        "orange peel",
+        "citrus",
+        "citrus oil",
+        "tangerine"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Citric acid, psoralens, and limonene essential oils in peels/stems/seeds (1-2 plain peeled orange segments are mildly safe)",
+        "clinical_signs": "Stomach upset, drooling, vomiting from peels/oils",
+        "action": "Keep citrus peels, oils, and lemons/limes away; peeled sweet orange flesh in tiny amounts is low risk."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Essential oils (limonene/linalool) and psoralens (cats are highly sensitive to citrus oils)",
+        "clinical_signs": "Drooling, vomiting, diarrhea, photosensitivity, CNS depression with oils",
+        "action": "Avoid all citrus fruit, peels, and citrus cleaning/essential oils around cats."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Seedless watermelon"
+      ]
+    },
+    {
+      "id": "walnuts",
+      "name": "Black Walnuts, Moldy Walnuts & Pecans",
+      "aliases": [
+        "walnut",
+        "walnuts",
+        "black walnut",
+        "pecan",
+        "pecans",
+        "hickory nuts",
+        "moldy nuts"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Juglone (black walnut) and tremorgenic mycotoxins (penitrem A / roquefortine C) on damp/moldy nuts",
+        "clinical_signs": "Severe muscle tremors, panting, hyperthermia, seizures, vomiting",
+        "action": "EMERGENCY if tremors begin — clean up fallen backyard walnuts promptly."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Juglone / mycotoxins + high fat",
+        "clinical_signs": "Vomiting, tremors, lethargy",
+        "action": "Keep nuts strictly away from cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "almonds",
+      "name": "Almonds, Cashews & Pistachios",
+      "aliases": [
+        "almond",
+        "almonds",
+        "cashew",
+        "cashews",
+        "pistachio",
+        "pistachios",
+        "mixed nuts",
+        "trail mix"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "High fat (pancreatitis), heavy salt, choking/obstruction risk; trail mix often contains toxic raisins/chocolate",
+        "clinical_signs": "Vomiting, diarrhea, coughing/choking, pancreatitis",
+        "action": "Avoid feeding nuts; check immediately if trail mix contained raisins or macadamia nuts."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High fat and choking risk",
+        "clinical_signs": "GI upset, vomiting",
+        "action": "Skip nuts for cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried chicken",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg & Pumpkin Spice Mixes",
+      "aliases": [
+        "nutmeg",
+        "pumpkin spice",
+        "mace",
+        "eggnog"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Myristicin",
+        "clinical_signs": "Disorientation, elevated heart rate, high blood pressure, dry mouth, abdominal pain, seizures in larger amounts",
+        "action": "Keep spice jars and spiced baked goods out of reach; call vet if large amount ingested."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Myristicin",
+        "clinical_signs": "Disorientation, vomiting, elevated heart rate, tremors",
+        "action": "Avoid all spiced holiday foods."
+      },
+      "safe_alternatives": [
+        "Plain 100% pure pumpkin puree (unspiced)"
+      ]
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon & Cinnamon Essential Oil",
+      "aliases": [
+        "cinnamon",
+        "cinnamon roll",
+        "cinnamon oil",
+        "cassia"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Powdered spice irritates mouth/airways; concentrated cinnamon oil is toxic; baked goods may have nutmeg/raisins/xylitol",
+        "clinical_signs": "Coughing, choking, mouth redness; liver/blood-sugar irritation from essential oil",
+        "action": "Never give cinnamon oil or dry spoonfuls; tiny trace in baked dog biscuits is non-toxic."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Coumarin and phenolic essential oils (poor feline liver metabolism)",
+        "clinical_signs": "Oral irritation, vomiting, diarrhea, liver stress from oils",
+        "action": "Avoid cinnamon spice and cinnamon diffusers around cats."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain cooked apple"
+      ]
+    },
+    {
+      "id": "salt",
+      "name": "Excess Salt, Playdough & Rock Salt Ice Melt",
+      "aliases": [
+        "salt",
+        "table salt",
+        "playdough",
+        "homemade playdough",
+        "salt dough",
+        "rock salt",
+        "ice melt",
+        "seawater",
+        "ocean water"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Hypernatremia (sodium ion poisoning)",
+        "clinical_signs": "Extreme thirst, vomiting, diarrhea, tremors, disorientation, cerebral edema, seizures",
+        "action": "EMERGENCY for homemade salt-dough ornaments, rock salt, or seawater gulping — vet-guided slow fluid correction required."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Hypernatremia (sodium ion toxicity — including licking salt lamps!)",
+        "clinical_signs": "Vomiting, wobbliness, lethargy, tremors, seizures",
+        "action": "EMERGENCY — keep Himalayan salt lamps and salted snacks completely out of cat reach."
+      },
+      "safe_alternatives": [
+        "Pet-safe urea/magnesium-free paw balm",
+        "Fresh water"
+      ]
+    },
+    {
+      "id": "antifreeze",
+      "name": "Antifreeze (Ethylene Glycol)",
+      "aliases": [
+        "antifreeze",
+        "ethylene glycol",
+        "coolant",
+        "radiator fluid",
+        "brake fluid",
+        "snow globe"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ethylene glycol metabolites (oxalic acid forms lethal calcium oxalate crystals in kidneys)",
+        "clinical_signs": "Stage 1 (30 min-12h): 'drunk' staggering, vomiting, intense thirst; Stage 2: false recovery; Stage 3: fatal kidney failure",
+        "action": "CRITICAL LIFE-OR-DEATH EMERGENCY — antidote (fomepizole) MUST be given within hours of ingestion!"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ethylene glycol (even 1 teaspoon is lethal to an adult cat)",
+        "clinical_signs": "Staggering, vomiting, depression, rapid fatal acute renal failure",
+        "action": "CRITICAL EMERGENCY — rush to ER vet immediately; window for antidote in cats is ~3 hours!"
+      },
+      "safe_alternatives": [
+        "Propylene-glycol pet-safer coolant stored locked away"
+      ]
+    },
+    {
+      "id": "rodenticide",
+      "name": "Rat & Mouse Poison (Rodenticides)",
+      "aliases": [
+        "rat poison",
+        "mouse poison",
+        "rodenticide",
+        "d-con",
+        "bromethalin",
+        "cholecalciferol",
+        "anticoagulant bait"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Anticoagulants (internal bleeding), bromethalin (brain swelling), or cholecalciferol (fatal hypercalcemia/kidney failure)",
+        "clinical_signs": "Depends on active ingredient — may be silent for 2-5 days until lethal bleeding or neurological collapse",
+        "action": "CRITICAL EMERGENCY — bring exact package/label to ER immediately so vet treats the right toxin class!"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Anticoagulants, bromethalin, or cholecalciferol (including eating poisoned rodents)",
+        "clinical_signs": "Weakness, pale gums, bleeding, tremors, seizures, kidney failure",
+        "action": "CRITICAL EMERGENCY — seek immediate ER care and bring bait packaging."
+      },
+      "safe_alternatives": [
+        "Enclosed mechanical snap traps inside locked tamper-proof stations"
+      ]
+    },
+    {
+      "id": "permethrin",
+      "name": "Dog Flea/Tick Spot-On (Permethrin / Pyrethroids)",
+      "aliases": [
+        "permethrin",
+        "pyrethrin",
+        "pyrethroid",
+        "dog flea medicine",
+        "flea collar",
+        "k9 advantix"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Generally safe when dosed strictly per dog label weight (toxic if overdosed)",
+        "clinical_signs": "Drooling or tremors only on accidental oral ingestion or heavy overdose",
+        "action": "Follow exact veterinary weight chart and keep away from cats while wet."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Permethrin (cats lack glucuronide conjugation — severe neurotoxicity)",
+        "clinical_signs": "Violent full-body tremors, hypersalivation, hyperthermia, seizures, death",
+        "action": "CRITICAL FELINE EMERGENCY — NEVER apply dog flea treatments to cats; bathe immediately in lukewarm water + Dawn dish soap and rush to ER."
+      },
+      "safe_alternatives": [
+        "Feline-specific veterinarian-prescribed parasite prevention only"
+      ]
+    },
+    {
+      "id": "antidepressants",
+      "name": "Human Antidepressants & ADHD Meds (SSRIs, SNRIs, Adderall)",
+      "aliases": [
+        "ssri",
+        "prozac",
+        "zoloft",
+        "lexapro",
+        "effexor",
+        "venlafaxine",
+        "adderall",
+        "ritalin",
+        "vyvanse",
+        "cymbalta",
+        "wellbutrin"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Serotonin syndrome / severe CNS stimulation",
+        "clinical_signs": "Agitation, panting, tremors, racing heart, high blood pressure, hyperthermia, seizures",
+        "action": "EMERGENCY — call ER vet or poison control immediately with exact mg strength."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Serotonin syndrome (cats are notoriously drawn to venlafaxine/Effexor capsules!)",
+        "clinical_signs": "Dilated pupils, intense agitation, vocalization, tremors, tachycardia, seizures",
+        "action": "CRITICAL EMERGENCY — seek ER care immediately."
+      },
+      "safe_alternatives": [
+        "Store all human pill bottles in closed high cabinets"
+      ]
+    },
+    {
+      "id": "vitamin-d",
+      "name": "Vitamin D3 & Topical Psoriasis Creams (Calcipotriene)",
+      "aliases": [
+        "vitamin d",
+        "vitamin d3",
+        "calcipotriene",
+        "dovonex",
+        "multivitamin"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Hypercalcemia causing soft-tissue mineralization and acute kidney failure",
+        "clinical_signs": "Vomiting, loss of appetite, extreme thirst/urination, kidney failure within 24-72h",
+        "action": "EMERGENCY — even small amounts of prescription topical Vitamin D cream can be fatal."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Severe hypercalcemia and nephrocalcinosis",
+        "clinical_signs": "Vomiting, lethargy, excessive drinking, acute kidney failure",
+        "action": "EMERGENCY — rush to ER vet with product tube or bottle."
+      },
+      "safe_alternatives": [
+        "Keep all vitamins and topical prescriptions sealed away"
+      ]
+    },
+    {
+      "id": "hydrogen-peroxide",
+      "name": "3% Hydrogen Peroxide",
+      "aliases": [
+        "hydrogen peroxide",
+        "peroxide"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Gastric mucosal irritant (only ever used to induce vomiting under direct veterinary guidance)",
+        "clinical_signs": "Foaming, vomiting, risk of severe esophageal/stomach ulceration or aspiration if misused",
+        "action": "NEVER induce vomiting without calling a vet or poison hotline first — corrosive or sharp items make it deadly."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Causes severe hemorrhagic gastritis and esophageal injury in cats",
+        "clinical_signs": "Bloody vomiting, severe oral/gastric ulceration",
+        "action": "NEVER give hydrogen peroxide to cats — veterinarians use safe injectable antiemetics/emetics instead."
+      },
+      "safe_alternatives": [
+        "Call vet or ASPCA Poison Control before any home intervention"
+      ]
+    },
+    {
+      "id": "bleach",
+      "name": "Bleach, Pine-Sol & Phenolic Disinfectants",
+      "aliases": [
+        "bleach",
+        "clorox",
+        "pine sol",
+        "pine-sol",
+        "lysol",
+        "phenols",
+        "cleaning spray",
+        "laundry pods",
+        "tide pods"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Corrosive alkali/oxidizers, phenols, and concentrated detergents",
+        "clinical_signs": "Oral burns, foaming drool, vomiting, coughing/aspiration pneumonia, GI ulceration",
+        "action": "EMERGENCY — do NOT induce vomiting; rinse mouth/paws gently with water and contact vet."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Phenols (Pine-Sol/Lysol) cause severe feline liver failure + corrosive burns from bleach/pods",
+        "clinical_signs": "Oral ulcers, hypersalivation, respiratory distress, liver failure",
+        "action": "CRITICAL EMERGENCY — rinse coat/paws if exposed and seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "Diluted unscented castile soap",
+        "Enzyme pet-safe cleaners"
+      ]
+    },
+    {
+      "id": "mothballs",
+      "name": "Mothballs (Naphthalene & Paradichlorobenzene)",
+      "aliases": [
+        "mothballs",
+        "mothball",
+        "naphthalene"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Naphthalene / paradichlorobenzene",
+        "clinical_signs": "Vomiting, mothball breath odor, hemolytic anemia, liver failure, tremors, seizures",
+        "action": "EMERGENCY — even a single mothball requires immediate veterinary evaluation."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Naphthalene (extreme feline red blood cell & liver toxicity)",
+        "clinical_signs": "Vomiting, lethargy, brown/pale gums, seizures, liver failure",
+        "action": "CRITICAL EMERGENCY — seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "Airtight garment bags",
+        "Cedar blocks stored inside closed bins"
+      ]
+    },
+    {
+      "id": "fertilizer",
+      "name": "Lawn Fertilizer, Cocoa Mulch & Slug Bait",
+      "aliases": [
+        "fertilizer",
+        "cocoa mulch",
+        "slug bait",
+        "snail bait",
+        "metaldehyde",
+        "bone meal",
+        "blood meal",
+        "weed killer"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Metaldehyde ('shake and bake' seizures), theobromine (cocoa mulch), iron/organophosphates",
+        "clinical_signs": "Severe muscle tremors, hyperthermia, vomiting, seizures, iron GI bleeding",
+        "action": "EMERGENCY — bring bag label to ER vet immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Metaldehyde / herbicides / concentrated minerals",
+        "clinical_signs": "Drooling, tremors, seizures, vomiting",
+        "action": "EMERGENCY — wash paws and rush to ER if exposed."
+      },
+      "safe_alternatives": [
+        "Plain cedar or pine bark mulch",
+        "Pet-safe organic compost"
+      ]
+    },
+    {
+      "id": "popcorn",
+      "name": "Plain Air-Popped Popcorn (No Butter, Salt or Kernels)",
+      "aliases": [
+        "popcorn",
+        "kettle corn",
+        "buttered popcorn"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain air-popped kernels are safe; butter/salt/caramel and unpopped kernels pose GI/tooth hazards",
+        "clinical_signs": "Unpopped kernels can wedge in gums or choke",
+        "action": "Share only fully popped, completely plain pieces."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Choking hazard and zero feline nutritional benefit",
+        "clinical_signs": "Gagging if kernel sticks in throat",
+        "action": "Skip popcorn for cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried chicken",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Plain Baked White/Wheat Bread (NOT Raw Dough)",
+      "aliases": [
+        "bread",
+        "toast",
+        "plain bread",
+        "bagel",
+        "crackers"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain baked bread is non-toxic (empty calories; verify ZERO raisins, garlic, onion, or xylitol)",
+        "clinical_signs": "None in tiny plain pieces",
+        "action": "Never share raw yeast dough (EMERGENCY) or raisin/garlic bread."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Empty carbohydrates; verify zero garlic/onion/raisins",
+        "clinical_signs": "Mild GI upset if overfed",
+        "action": "Not recommended as a routine cat treat."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Plain rice"
+      ]
+    },
+    {
+      "id": "honey",
+      "name": "Raw or Pasteurized Honey",
+      "aliases": [
+        "honey",
+        "raw honey",
+        "manuka honey",
+        "maple syrup"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Very high sugar; raw honey carries Clostridium botulinum spore risk for puppies under 1 year",
+        "clinical_signs": "Tooth decay, blood sugar spikes, upset stomach",
+        "action": "Avoid completely in puppies and diabetic dogs; tiny drop only in healthy adult dogs."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High sugar (cats cannot even taste sweetness)",
+        "clinical_signs": "GI upset or diarrhea",
+        "action": "Skip sweeteners for cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "strawberries-kiwi-pear",
+      "name": "Pears (Seedless Flesh Only)",
+      "aliases": [
+        "pear",
+        "pears"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Flesh is safe; remove core and seeds (trace cyanogenic glycosides)",
+        "clinical_signs": "None when cored and sliced",
+        "action": "Serve fresh plain seedless slices (avoid sugary canned pears)."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in seedless flesh",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny seedless pieces if curious."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Peeled apple slices"
+      ]
+    },
+    {
+      "id": "pineapple",
+      "name": "Fresh Pineapple (No Skin or Core)",
+      "aliases": [
+        "pineapple",
+        "fresh pineapple"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fresh flesh is safe in small bites (high sugar; avoid tough core, spiky skin, and sugary syrup)",
+        "clinical_signs": "Mild loose stool if overfed",
+        "action": "Offer 2-3 small fresh chunks occasionally."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic fresh flesh (high sugar)",
+        "clinical_signs": "Mild stomach upset if too much",
+        "action": "Not needed for cats; tiny fresh bite is non-toxic."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Seedless watermelon"
+      ]
+    },
+    {
+      "id": "mango",
+      "name": "Mango (Peeled, Seedless Flesh Only)",
+      "aliases": [
+        "mango",
+        "mangoes"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Peeled flesh is safe; NEVER give the hard pit (choking/obstruction + trace cyanide) or tough skin",
+        "clinical_signs": "GI blockage if pit swallowed",
+        "action": "Peel, discard pit safely, and share small ripe cubes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic peeled flesh",
+        "clinical_signs": "None in tiny bites",
+        "action": "Keep pit away; tiny peeled piece is non-toxic."
+      },
+      "safe_alternatives": [
+        "Cantaloupe",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut Flesh & Unsweetened Coconut Oil",
+      "aliases": [
+        "coconut",
+        "coconut oil",
+        "coconut water",
+        "coconut milk"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "High medium-chain fatty acids (and coconut water is high potassium); avoid shells",
+        "clinical_signs": "Loose stool, greasy diarrhea, or pancreatitis if overfed",
+        "action": "Limit to tiny unsweetened amounts (check label for xylitol in sweetened flakes)."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "High fat content",
+        "clinical_signs": "Vomiting or loose stool",
+        "action": "Avoid coconut milk/water and use only vet-approved skin care."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Organic paw balm"
+      ]
+    },
+    {
+      "id": "raspberries",
+      "name": "Raspberries & Blackberries",
+      "aliases": [
+        "raspberry",
+        "raspberries",
+        "blackberry",
+        "blackberries"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe in small handfuls (raspberries contain tiny natural trace xylitol far below toxic thresholds when fed modestly)",
+        "clinical_signs": "None when limited to a small cup or less",
+        "action": "Feed fresh plain berries in moderation."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None in 1-2 plain berries",
+        "clinical_signs": "None expected",
+        "action": "Safe occasional tiny taste."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Strawberries"
+      ]
+    },
+    {
+      "id": "cranberries",
+      "name": "Plain Fresh or Dried Cranberries (Unsweetened, No Raisins)",
+      "aliases": [
+        "cranberry",
+        "cranberries",
+        "cranberry sauce"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fresh cranberries are safe; WARNING: dried mixes often include toxic raisins, high sugar, or alcohol",
+        "clinical_signs": "Mild stomach upset if overfed",
+        "action": "Offer a few plain fresh/cooked cranberries only; skip sugary canned sauce."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsweetened cranberries are non-toxic",
+        "clinical_signs": "Most cats dislike tart berries",
+        "action": "Never offer raisin trail mix."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "pork",
+      "name": "Plain Fully Cooked Lean Pork",
+      "aliases": [
+        "pork",
+        "pork chop",
+        "pork tenderloin",
+        "raw pork"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fully cooked lean tenderloin (no bones, BBQ rub, garlic, or fatty bacon/ham) is safe; raw pork risks Trichinella",
+        "clinical_signs": "Fatty cuts trigger pancreatitis",
+        "action": "Cook thoroughly to 145F completely unseasoned and boneless."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fully cooked lean pork is safe as a rare bite; never raw or cured ham/bacon",
+        "clinical_signs": "None when lean and plain",
+        "action": "Serve lean unseasoned cooked pork only."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Plain cooked turkey"
+      ]
+    },
+    {
+      "id": "lamb",
+      "name": "Plain Cooked Lean Lamb",
+      "aliases": [
+        "lamb",
+        "cooked lamb"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain boneless cooked lean lamb is safe (trim excess fat; avoid garlic/rosemary butter rubs)",
+        "clinical_signs": "Pancreatitis risk only from very fatty trimmings",
+        "action": "Trim fat and cook completely plain."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain boneless cooked lean lamb is safe",
+        "clinical_signs": "None when plain and trimmed",
+        "action": "Offer small plain cooked bites."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "sardines",
+      "name": "Plain Water-Packed Boneless Sardines (No Salt)",
+      "aliases": [
+        "sardine",
+        "sardines"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe omega-3 topper when packed in water with zero added salt, oil, mustard, or hot sauce",
+        "clinical_signs": "Loose stool only if overfed",
+        "action": "Offer 1-2 plain unsalted water-packed sardines once or twice weekly."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsalted water-packed sardines are safe in tiny occasional pieces",
+        "clinical_signs": "GI upset if packed in oil/sauce",
+        "action": "Drain thoroughly and offer half a small water-packed sardine occasionally."
+      },
+      "safe_alternatives": [
+        "Freeze-dried wild Alaskan salmon"
+      ]
+    },
+    {
+      "id": "mackerel",
+      "name": "Plain Cooked White Fish (Cod, Pollock, Tilapia, Whitefish)",
+      "aliases": [
+        "cod",
+        "tilapia",
+        "whitefish",
+        "pollock",
+        "haddock",
+        "cooked fish"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fully cooked boneless fish is safe & digestible; avoid fried fish, bones, and seasoning",
+        "clinical_signs": "None when cooked plain and completely deboned",
+        "action": "Steam or bake plain without butter, lemon, or garlic."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fully cooked boneless white fish is safe as a treat",
+        "clinical_signs": "None expected",
+        "action": "Debone carefully and serve plain."
+      },
+      "safe_alternatives": [
+        "Freeze-dried wild Alaskan salmon"
+      ]
+    },
+    {
+      "id": "bell-pepper",
+      "name": "Red, Yellow & Green Bell Peppers",
+      "aliases": [
+        "bell pepper",
+        "bell peppers",
+        "red pepper",
+        "sweet pepper"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (plain sweet bell peppers only — NEVER spicy chili/jalapeno peppers)",
+        "clinical_signs": "None when stems/seeds removed",
+        "action": "Remove stem/seeds and slice plain red bell pepper strips."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic plain sweet bell pepper (avoid spicy peppers)",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain bites."
+      },
+      "safe_alternatives": [
+        "Carrots",
+        "Cucumber"
+      ]
+    },
+    {
+      "id": "spicy-peppers",
+      "name": "Jalapenos, Chili Peppers & Hot Sauce",
+      "aliases": [
+        "jalapeno",
+        "jalapenos",
+        "chili pepper",
+        "hot sauce",
+        "sriracha",
+        "cayenne",
+        "habanero",
+        "capsaicin"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Capsaicin (severe GI irritation; hot sauces also often contain garlic/onion/salt)",
+        "clinical_signs": "Drooling, pawing at mouth, vomiting, painful diarrhea, excessive thirst",
+        "action": "Avoid all spicy foods; offer fresh water and call vet if sauce contained onion/garlic."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Capsaicin (painful oral and GI irritation)",
+        "clinical_signs": "Drooling, vomiting, diarrhea, distress",
+        "action": "Keep all spicy sauces strictly away from cats."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Plain cucumber"
+      ]
+    },
+    {
+      "id": "lettuce",
+      "name": "Romaine, Butter & Iceberg Lettuce",
+      "aliases": [
+        "lettuce",
+        "romaine",
+        "arugula",
+        "kale"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain washed lettuce is safe (skip salad dressings containing garlic, onion, or high fat; note kale has isothiocyanates/oxalates)",
+        "clinical_signs": "None expected",
+        "action": "Serve plain washed chopped leaves without dressing."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain washed lettuce is safe (some cats enjoy crunchy greens)",
+        "clinical_signs": "None expected",
+        "action": "Offer plain rinsed leaf bits — never dressed salad."
+      },
+      "safe_alternatives": [
+        "Cat grass",
+        "Cucumber",
+        "Green beans"
+      ]
+    },
+    {
+      "id": "asparagus",
+      "name": "Plain Cooked Asparagus",
+      "aliases": [
+        "asparagus"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic (raw stalks are tough/choking hazard; steam plain and chop; never garlic butter)",
+        "clinical_signs": "None when cooked plain",
+        "action": "Trim woody ends, steam plain, and chop finely."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic when steamed plain and soft",
+        "clinical_signs": "None expected",
+        "action": "Safe in tiny plain steamed bits."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Zucchini"
+      ]
+    },
+    {
+      "id": "cauliflower",
+      "name": "Plain Steamed Cauliflower & Brussels Sprouts",
+      "aliases": [
+        "cauliflower",
+        "brussels sprouts",
+        "cabbage"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic plain cooked (cruciferous veggies can cause noticeable gas)",
+        "clinical_signs": "Flatulence or mild stomach rumble if overfed",
+        "action": "Serve small plain steamed florets sparingly."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny plain steamed pieces",
+        "clinical_signs": "Mild gas if overfed",
+        "action": "Safe occasional tiny bite."
+      },
+      "safe_alternatives": [
+        "Green beans",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "sweet-corn",
+      "name": "Plain Cooked Corn Kernels (Off the Cob)",
+      "aliases": [
+        "corn",
+        "corn kernels",
+        "sweet corn"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain off-the-cob kernels are safe; NEVER feed the cob itself (severe intestinal blockage)",
+        "clinical_signs": "None from plain kernels",
+        "action": "Serve plain unbuttered unsalted kernels strictly off the cob."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain kernels off the cob are non-toxic",
+        "clinical_signs": "None expected",
+        "action": "Keep cobs and buttered seasoning away."
+      },
+      "safe_alternatives": [
+        "Green peas",
+        "Carrots"
+      ]
+    },
+    {
+      "id": "quinoa",
+      "name": "Plain Cooked Rinsed Quinoa",
+      "aliases": [
+        "quinoa"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Rinsed plain cooked quinoa is safe (unwashed quinoa hulls carry bitter saponins)",
+        "clinical_signs": "Mild GI upset if unwashed",
+        "action": "Rinse thoroughly before cooking in plain water."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny rinsed plain amounts",
+        "clinical_signs": "None expected",
+        "action": "Cats need meat-first nutrition; tiny taste is safe."
+      },
+      "safe_alternatives": [
+        "Plain rice",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Plain Cooked Pasta (No Sauce)",
+      "aliases": [
+        "pasta",
+        "noodles",
+        "spaghetti",
+        "macaroni"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain boiled pasta is non-toxic (empty carbs; NEVER serve with garlic/onion marinara or heavy cream sauce)",
+        "clinical_signs": "Weight gain if frequent",
+        "action": "Share only 1-2 plain unsauced noodles occasionally."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Empty refined starch; sauces often contain toxic onion/garlic",
+        "clinical_signs": "GI upset if sauced",
+        "action": "Skip pasta for cats."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "sunflower-seeds",
+      "name": "Plain Unsalted Shelled Sunflower & Pumpkin Seeds",
+      "aliases": [
+        "sunflower seeds",
+        "pumpkin seeds",
+        "pepitas",
+        "chia seeds",
+        "flaxseed"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsalted shelled seeds are safe in tiny sprinkles; shells can irritate stomach",
+        "clinical_signs": "GI upset if heavily salted or fed with hulls",
+        "action": "Use plain raw/roasted unsalted shelled seeds sparingly."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsalted shelled seeds are non-toxic in tiny sprinkles",
+        "clinical_signs": "None expected",
+        "action": "Avoid salted or spiced snack seeds."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "basil",
+      "name": "Fresh Basil, Parsley (Curly) & Rosemary",
+      "aliases": [
+        "basil",
+        "rosemary",
+        "curly parsley",
+        "thyme",
+        "cilantro",
+        "dill"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Fresh culinary basil, curly parsley, rosemary, cilantro & dill are safe (avoid spring parsley / large amounts of rosemary oil)",
+        "clinical_signs": "None in normal culinary pinches",
+        "action": "Safe fresh kitchen garden herbs for dog homes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Fresh basil, rosemary, thyme, and cilantro are non-toxic (avoid concentrated essential oils)",
+        "clinical_signs": "None in fresh plant form",
+        "action": "Safe fresh herb window pots for cat homes."
+      },
+      "safe_alternatives": [
+        "Catnip",
+        "Cat grass"
+      ]
+    },
+    {
+      "id": "mint",
+      "name": "Garden Mint (Spearmint & Peppermint — NOT Pennyroyal)",
+      "aliases": [
+        "mint",
+        "spearmint",
+        "peppermint",
+        "pennyroyal"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Tiny fresh spearmint/peppermint leaf is mild, but large amounts cause GI upset and PENNYROYAL mint is LETHAL to liver",
+        "clinical_signs": "Vomiting/diarrhea from large quantities; severe liver failure from pennyroyal or peppermint oil",
+        "action": "Keep peppermint oil and pennyroyal completely away; tiny fresh spearmint leaf is low risk."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Menthol/essential oils in Mentha species (and deadly pennyroyal)",
+        "clinical_signs": "Vomiting, diarrhea, drooling, liver toxicity from concentrated oils",
+        "action": "Keep mint plants and peppermint oils away from cats (use catnip instead)."
+      },
+      "safe_alternatives": [
+        "Catnip",
+        "Fresh basil",
+        "Cat grass"
+      ]
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender & Lavender Essential Oil",
+      "aliases": [
+        "lavender",
+        "lavender oil",
+        "lavender plant"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Linalool and linalyl acetate (mild GI upset if plant chewed; concentrated oil is toxic)",
+        "clinical_signs": "Nausea, vomiting, reduced appetite",
+        "action": "Avoid essential oil ingestion and keep potted lavender out of chewing range."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Linalool and linalyl acetate (cats lack enzymes to clear essential oil compounds)",
+        "clinical_signs": "Drooling, vomiting, lethargy, respiratory irritation, liver stress from oil diffusers",
+        "action": "Do not diffuse lavender oil in rooms with cats or place plants within reach."
+      },
+      "safe_alternatives": [
+        "Catnip",
+        "Spider plant",
+        "Orchids"
+      ]
+    },
+    {
+      "id": "daffodil",
+      "name": "Daffodils & Paperwhites (Narcissus)",
+      "aliases": [
+        "daffodil",
+        "daffodils",
+        "paperwhite",
+        "paperwhites",
+        "jonquil"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lycorine alkaloid and calcium oxalate crystals (heaviest in bulbs)",
+        "clinical_signs": "Severe vomiting, salivation, diarrhea, low blood pressure, tremors, cardiac arrhythmias from bulbs",
+        "action": "Block access to spring bulbs and vase water; contact vet if chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lycorine and calcium oxalate crystals",
+        "clinical_signs": "Intense vomiting, drooling, diarrhea, lethargy, arrhythmias",
+        "action": "Keep potted paperwhites and cut daffodils out of cat homes."
+      },
+      "safe_alternatives": [
+        "Sunflowers",
+        "Orchids",
+        "Roses"
+      ]
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "Chrysanthemums (Mums)",
+      "aliases": [
+        "chrysanthemum",
+        "chrysanthemums",
+        "mums",
+        "mum"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Sesquiterpene lactones and pyrethrins",
+        "clinical_signs": "Vomiting, diarrhea, hypersalivation, incoordination, skin irritation",
+        "action": "Keep porch fall mums elevated out of chewing reach."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Natural pyrethrins and sesquiterpene lactones",
+        "clinical_signs": "Drooling, vomiting, diarrhea, wobbliness, tremors",
+        "action": "Avoid live mums indoors with cats."
+      },
+      "safe_alternatives": [
+        "Sunflowers",
+        "Gerbera daisies",
+        "Snapdragons"
+      ]
+    },
+    {
+      "id": "hydrangea",
+      "name": "Hydrangea",
+      "aliases": [
+        "hydrangea",
+        "hydrangeas"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cyanogenic glycoside (amygdalin — mostly GI toxicity in pets)",
+        "clinical_signs": "Vomiting, diarrhea, lethargy, abdominal discomfort",
+        "action": "Prune low branches and discourage chewing flower buds."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cyanogenic glycosides",
+        "clinical_signs": "Vomiting, diarrhea, depression",
+        "action": "Keep cut hydrangea arrangements out of cat reach."
+      },
+      "safe_alternatives": [
+        "Roses",
+        "Camellia",
+        "Orchids"
+      ]
+    },
+    {
+      "id": "peony",
+      "name": "Peonies",
+      "aliases": [
+        "peony",
+        "peonies"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Paeonol (concentrated in bark/roots and petals)",
+        "clinical_signs": "Vomiting, diarrhea, lethargy",
+        "action": "Keep cut peonies off low coffee tables."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Paeonol",
+        "clinical_signs": "Vomiting, diarrhea, depression",
+        "action": "Place cut peonies in pet-free rooms or choose roses/orchids."
+      },
+      "safe_alternatives": [
+        "Roses",
+        "Orchids",
+        "Snapdragons"
+      ]
+    },
+    {
+      "id": "foxglove",
+      "name": "Foxglove (Digitalis purpurea)",
+      "aliases": [
+        "foxglove",
+        "digitalis"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardiac glycosides (digitoxin/digoxin)",
+        "clinical_signs": "Vomiting, abnormal heart rhythm, severe weakness, collapse, heart failure",
+        "action": "CRITICAL EMERGENCY — seek immediate ER cardiac care."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cardiac glycosides",
+        "clinical_signs": "Vomiting, dangerous arrhythmias, collapse",
+        "action": "CRITICAL EMERGENCY — rush to ER vet immediately."
+      },
+      "safe_alternatives": [
+        "Snapdragons",
+        "Sunflowers",
+        "Camellia"
+      ]
+    },
+    {
+      "id": "yew",
+      "name": "Yew Shrubs (Taxus species)",
+      "aliases": [
+        "yew",
+        "japanese yew",
+        "english yew",
+        "taxus"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Taxine alkaloids (entire plant except fleshy red aril is rapidly fatal)",
+        "clinical_signs": "Tremors, difficulty breathing, vomiting, sudden acute cardiac arrest",
+        "action": "CRITICAL EMERGENCY — chewing even a single twig or needle cluster can be fatal."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Taxine alkaloids",
+        "clinical_signs": "Tremors, dyspnea, sudden cardiac collapse",
+        "action": "CRITICAL EMERGENCY — remove yew clippings immediately and rush to ER if chewed."
+      },
+      "safe_alternatives": [
+        "Camellia",
+        "Rosemary shrubs"
+      ]
+    },
+    {
+      "id": "castor-bean",
+      "name": "Castor Bean Plant (Ricinus communis)",
+      "aliases": [
+        "castor bean",
+        "castor oil plant",
+        "ricin"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ricin (potently concentrated in seeds)",
+        "clinical_signs": "Severe abdominal pain, bloody diarrhea, violent vomiting, dehydration, organ failure, seizures",
+        "action": "CRITICAL EMERGENCY — even 1 chewed seed can be fatal; rush to ER immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Ricin",
+        "clinical_signs": "Severe bloody vomiting/diarrhea, shock, organ failure",
+        "action": "CRITICAL EMERGENCY — immediate ER intervention required."
+      },
+      "safe_alternatives": [
+        "Hibiscus",
+        "Sunflowers"
+      ]
+    },
+    {
+      "id": "begonia",
+      "name": "Begonias",
+      "aliases": [
+        "begonia",
+        "begonias",
+        "wax begonia",
+        "rex begonia"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Soluble calcium oxalates (highest concentration in underground tubers)",
+        "clinical_signs": "Oral irritation, drooling, vomiting, difficulty swallowing",
+        "action": "Keep potted begonias and tubers out of digging/chewing reach."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Soluble calcium oxalates",
+        "clinical_signs": "Drooling, mouth pain, vomiting",
+        "action": "Swap for pet-safe African violet or peperomia."
+      },
+      "safe_alternatives": [
+        "African violet",
+        "Peperomia",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "monstera-adansonii",
+      "name": "Anthurium (Flamingo Flower)",
+      "aliases": [
+        "anthurium",
+        "flamingo flower",
+        "laceleaf"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Oral burning, pawing at mouth, drooling, vomiting",
+        "action": "Keep out of reach; rinse mouth with cool water if chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Mouth irritation, drooling, swelling, vomiting",
+        "action": "Replace with non-toxic Phalaenopsis orchid."
+      },
+      "safe_alternatives": [
+        "Phalaenopsis orchid",
+        "African violet"
+      ]
+    },
+    {
+      "id": "dracaena",
+      "name": "Dracaena (Corn Plant, Dragon Tree, Lucky Bamboo)",
+      "aliases": [
+        "dracaena",
+        "corn plant",
+        "dragon tree",
+        "lucky bamboo",
+        "marginata"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Saponins",
+        "clinical_signs": "Vomiting (sometimes blood-tinged), weakness, loss of appetite, drooling",
+        "action": "Keep elevated away from pets; consult vet if leaves are eaten."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Saponins",
+        "clinical_signs": "Vomiting, dilated pupils, hypersalivation, lethargy",
+        "action": "Avoid lucky bamboo and dracaena in cat homes; use parlor palm or true bamboo."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "True bamboo (Bambusa)",
+        "Ponytail palm"
+      ]
+    },
+    {
+      "id": "cyclamen",
+      "name": "Cyclamen (Persian Violet)",
+      "aliases": [
+        "cyclamen",
+        "persian violet"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Terpenoid saponins (concentrated heavily in roots/tubers)",
+        "clinical_signs": "Profuse salivation, vomiting, diarrhea; tubers can cause heart rhythm abnormalities and seizures",
+        "action": "Call vet promptly if roots or tubers are chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Terpenoid saponins",
+        "clinical_signs": "Drooling, vomiting, diarrhea, arrhythmias in severe ingestions",
+        "action": "Swap for true African violet (Saintpaulia)."
+      },
+      "safe_alternatives": [
+        "African violet",
+        "Orchids"
+      ]
+    },
+    {
+      "id": "kalanchoe",
+      "name": "Kalanchoe (Mother of Thousands)",
+      "aliases": [
+        "kalanchoe",
+        "mother of thousands",
+        "flaming katy"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Bufadienolides (cardiac glycoside compounds)",
+        "clinical_signs": "Vomiting, diarrhea, abnormal heart rhythms in larger ingestions",
+        "action": "Keep succulent pots out of reach and call vet if eaten."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Bufadienolides",
+        "clinical_signs": "Vomiting, diarrhea, lethargy, potential cardiac arrhythmia",
+        "action": "Swap for pet-safe Haworthia or Echeveria succulents."
+      },
+      "safe_alternatives": [
+        "Haworthia",
+        "Echeveria",
+        "Burro's tail"
+      ]
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflowers (Helianthus annuus)",
+      "aliases": [
+        "sunflower",
+        "sunflowers"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic ASPCA listed)",
+        "clinical_signs": "None expected",
+        "action": "Safe cheerful cut flower and garden bloom for dogs."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic ASPCA listed)",
+        "clinical_signs": "None expected",
+        "action": "Safe lily-free bouquet choice for cat households."
+      },
+      "safe_alternatives": [
+        "Roses",
+        "Orchids",
+        "Snapdragons"
+      ]
+    },
+    {
+      "id": "african-violet",
+      "name": "African Violet (Saintpaulia)",
+      "aliases": [
+        "african violet",
+        "saintpaulia"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Pet-safe blooming windowsill plant."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Pet-safe blooming windowsill plant for cats."
+      },
+      "safe_alternatives": [
+        "Orchids",
+        "Peperomia",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "peperomia",
+      "name": "Peperomia (Baby Rubber Plant / Watermelon Peperomia)",
+      "aliases": [
+        "peperomia",
+        "watermelon peperomia",
+        "baby rubber plant",
+        "pilea",
+        "chinese money plant"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe compact tabletop houseplant for dog homes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe tabletop houseplant for cat homes."
+      },
+      "safe_alternatives": [
+        "Calathea",
+        "Spider plant",
+        "Parlor palm"
+      ]
+    },
+    {
+      "id": "money-tree",
+      "name": "Money Tree (Pachira aquatica)",
+      "aliases": [
+        "money tree",
+        "pachira",
+        "pachira aquatica"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic; note: distinct from toxic jade 'money plant')",
+        "clinical_signs": "None expected",
+        "action": "Safe braided-trunk floor plant for dog homes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Safe tall floor plant for cat homes."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Cast iron plant"
+      ]
+    },
+    {
+      "id": "cast-iron-plant",
+      "name": "Cast Iron Plant (Aspidistra elatior)",
+      "aliases": [
+        "cast iron plant",
+        "aspidistra"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Low-light pet-safe alternative to snake plant and ZZ plant."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic)",
+        "clinical_signs": "None expected",
+        "action": "Low-light pet-safe alternative to snake plant and ZZ plant."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Calathea",
+        "Boston fern"
+      ]
+    },
+    {
+      "id": "haworthia",
+      "name": "Haworthia & Echeveria Succulents",
+      "aliases": [
+        "haworthia",
+        "echeveria",
+        "zebra plant",
+        "burros tail",
+        "christmas cactus"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic succulent group)",
+        "clinical_signs": "None expected",
+        "action": "Safe succulent alternatives to aloe and jade plants."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic succulent group)",
+        "clinical_signs": "None expected",
+        "action": "Safe succulent alternatives to aloe, kalanchoe, and jade plants."
+      },
+      "safe_alternatives": [
+        "Peperomia",
+        "Spider plant"
+      ]
+    },
+    {
+      "id": "benadryl",
+      "name": "Diphenhydramine (Plain Benadryl — NO Decongestants)",
+      "aliases": [
+        "benadryl",
+        "diphenhydramine",
+        "allergy pill",
+        "claritin-d",
+        "zyrtec-d"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plain diphenhydramine is sometimes vet-dosed, but '-D' formulas with pseudoephedrine/phenylephrine or liquid xylitol are EMERGENCY-TOXIC",
+        "clinical_signs": "Drowsiness or agitation; pseudoephedrine causes dangerous racing heart, high BP, and seizures",
+        "action": "NEVER give combination cold/sinus/allergy-D pills; confirm exact mg/lb with your vet first."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Bitter taste causes profuse foaming drool; '-D' decongestants and liquid xylitol are EMERGENCY-TOXIC",
+        "clinical_signs": "Heavy foaming, sedation or excitation; severe cardiac toxicity from decongestants",
+        "action": "Never administer human allergy pills to cats without direct veterinary orders."
+      },
+      "safe_alternatives": [
+        "Ask your veterinarian before giving any OTC antihistamine"
+      ]
+    },
+    {
+      "id": "pseudoephedrine",
+      "name": "Cold & Sinus Decongestants (Sudafed, Pseudoephedrine, Phenylephrine)",
+      "aliases": [
+        "sudafed",
+        "pseudoephedrine",
+        "phenylephrine",
+        "mucinex d",
+        "cold medicine",
+        "sinus medicine"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Sympathomimetic stimulant (severe vasoconstriction and CNS excitation)",
+        "clinical_signs": "Extreme panting, agitation, dilated pupils, racing heart, dangerous hypertension, seizures",
+        "action": "EMERGENCY — even 1-2 tablets can be life-threatening in small-to-medium dogs."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Sympathomimetic stimulant",
+        "clinical_signs": "Severe agitation, tachycardia, tremors, hyperthermia, seizures",
+        "action": "CRITICAL EMERGENCY — rush to ER vet immediately."
+      },
+      "safe_alternatives": [
+        "Keep all cold/flu packs locked in high medicine cabinets"
+      ]
+    },
+    {
+      "id": "melatonin",
+      "name": "Melatonin Supplements (Check Strictly for Xylitol!)",
+      "aliases": [
+        "melatonin",
+        "sleep gummies",
+        "melatonin gummies"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plain veterinary melatonin is sometimes vet-used, BUT human chewables/gummies frequently contain lethal XYLITOL",
+        "clinical_signs": "Severe hypoglycemia/liver failure if xylitol present; mild drowsiness otherwise",
+        "action": "Inspect label immediately for xylitol/birch sugar — if present, treat as an EMERGENCY."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Unregulated human supplement; gummies may contain xylitol or unsafe flavorings",
+        "clinical_signs": "Sedation or GI upset",
+        "action": "Consult vet before giving any calming supplement to cats."
+      },
+      "safe_alternatives": [
+        "Veterinarian-formulated pet calming chews",
+        "Calming donut bed"
+      ]
+    },
+    {
+      "id": "zinc-oxide",
+      "name": "Zinc Oxide Diaper Cream & Sunscreen + Pennies (Post-1982)",
+      "aliases": [
+        "zinc oxide",
+        "desitin",
+        "diaper cream",
+        "sunscreen",
+        "pennies",
+        "coins",
+        "zinc"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Elemental zinc (post-1982 US pennies are 97.5% zinc — stomach acid dissolves them causing severe toxicity)",
+        "clinical_signs": "Vomiting, orange/red urine, pale/yellow gums, acute hemolytic anemia, kidney/liver injury",
+        "action": "Call vet immediately if coins swallowed (X-ray needed) or sunscreen/diaper cream tube chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Zinc (plus salicylates in many human sunscreens)",
+        "clinical_signs": "Vomiting, diarrhea, lethargy, hemolytic anemia",
+        "action": "Keep creams and coins away; contact vet if ingested."
+      },
+      "safe_alternatives": [
+        "Veterinarian-approved pet-safe sun balm",
+        "Organic paw balm"
+      ]
+    },
+    {
+      "id": "batteries",
+      "name": "Button & Alkaline Batteries",
+      "aliases": [
+        "battery",
+        "batteries",
+        "button battery",
+        "lithium coin battery",
+        "aa battery",
+        "airtag battery"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Electrical current & corrosive alkaline/lithium burns perforate esophagus/stomach within 2 hours",
+        "clinical_signs": "Drooling, pawing at mouth, gray/black tongue lesions, vomiting, refusal to eat",
+        "action": "CRITICAL EMERGENCY — do NOT induce vomiting; go to ER immediately for urgent X-ray and removal."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Corrosive chemical and electrical tissue necrosis",
+        "clinical_signs": "Drooling, oral ulceration, vomiting, distress",
+        "action": "CRITICAL EMERGENCY — immediate ER X-ray and endoscopic removal needed."
+      },
+      "safe_alternatives": [
+        "Use flush-sealed tracker collars and keep spare coin cells locked away"
+      ]
+    },
+    {
+      "id": "string-ribbon",
+      "name": "Yarn, Tinsel, Dental Floss & Hair Ties",
+      "aliases": [
+        "tinsel",
+        "yarn",
+        "string",
+        "ribbon",
+        "dental floss",
+        "hair tie",
+        "hair ties",
+        "rubber band"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Linear foreign body hazard (can plicate and saw through intestinal walls)",
+        "clinical_signs": "Repeated vomiting, painful abdomen, lethargy, string visible under tongue or at rear",
+        "action": "NEVER pull a string protruding from mouth or rectum — seek immediate vet evaluation."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Linear foreign body (cats' barbed tongues pull string backward so they cannot spit it out)",
+        "clinical_signs": "Gagging, persistent vomiting, hiding, painful abdomen, life-threatening intestinal perforation",
+        "action": "EMERGENCY — NEVER pull protruding string/tinsel; take cat straight to vet."
+      },
+      "safe_alternatives": [
+        "Supervised feather wand toys stored away after play",
+        "Wool felt chase balls"
+      ]
+    },
+    {
+      "id": "silica-gel",
+      "name": "Silica Gel Desiccant Packets",
+      "aliases": [
+        "silica gel",
+        "desiccant",
+        "do not eat packet",
+        "oxygen absorber"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Silica gel beads are chemically inert (mild GI upset/choking); HOWEVER iron-based 'oxygen absorber' packets in jerky ARE TOXIC (iron poisoning)",
+        "clinical_signs": "Silica: mild stomach upset; Iron oxygen absorber: vomiting, bloody diarrhea, shock, liver failure",
+        "action": "Identify packet immediately! Silica gel = low risk (offer water); iron oxygen absorber = call vet urgently."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Silica gel is low toxicity; iron oxygen absorbers cause iron toxicity",
+        "clinical_signs": "Mild GI upset (silica) vs severe vomiting/lethargy (iron packet)",
+        "action": "Confirm packet type right away; contact vet if iron oxygen absorber."
+      },
+      "safe_alternatives": [
+        "Discard food-pouch packets immediately upon opening"
+      ]
+    },
+    {
+      "id": "grapes-wine-vinegar",
+      "name": "Apple Cider Vinegar & Vinegar",
+      "aliases": [
+        "vinegar",
+        "apple cider vinegar",
+        "acv"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Acetic acid (undiluted vinegar burns throat/esophagus and upsets stomach)",
+        "clinical_signs": "Drooling, vomiting, oral irritation if undiluted",
+        "action": "Avoid undiluted vinegar; keep bottles capped."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Acetic acid (irritates feline stomach and airways)",
+        "clinical_signs": "Drooling, vomiting, gagging",
+        "action": "Never add vinegar to cat water or food."
+      },
+      "safe_alternatives": [
+        "Fresh filtered water"
+      ]
+    },
+    {
+      "id": "raw-yeast",
+      "name": "Baking Soda & Baking Powder",
+      "aliases": [
+        "baking soda",
+        "baking powder",
+        "sodium bicarbonate"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Electrolyte imbalance (low potassium/calcium, high sodium) and painful gastric gas expansion in large amounts",
+        "clinical_signs": "Vomiting, diarrhea, muscle spasms, weakness, heart rhythm changes",
+        "action": "Keep pantry canisters latched; call vet if more than a teaspoon per 10 lb ingested."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Severe electrolyte shifts and metabolic alkalosis",
+        "clinical_signs": "Vomiting, weakness, tremors, breathing changes",
+        "action": "Contact vet promptly if ingested."
+      },
+      "safe_alternatives": [
+        "Store baking tins inside airtight pantry containers"
+      ]
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Miso, Soy Sauce & Bouillon Cubes",
+      "aliases": [
+        "soy sauce",
+        "bouillon",
+        "bouillon cube",
+        "miso",
+        "teriyaki sauce",
+        "gravy"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Extreme sodium concentration + frequent garlic/onion powder",
+        "clinical_signs": "Intense thirst, vomiting, tremors (salt toxicity), plus onion/garlic red-blood-cell risk",
+        "action": "Call vet if bouillon cubes or large amounts of soy sauce were eaten."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Extreme sodium + onion/garlic powder",
+        "clinical_signs": "Vomiting, lethargy, tremors, hemolytic anemia risk",
+        "action": "Never give human broth cubes; use unsalted onion-free pet broth."
+      },
+      "safe_alternatives": [
+        "Plain unsalted onion/garlic-free bone broth"
+      ]
+    },
+    {
+      "id": "ginger",
+      "name": "Fresh Ginger Root",
+      "aliases": [
+        "ginger",
+        "fresh ginger",
+        "ginger root"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny peeled plain amounts (avoid pickled sushi ginger or gingerbread with nutmeg/xylitol)",
+        "clinical_signs": "Mild stomach warmth if overfed",
+        "action": "Safe in tiny peeled pinches."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny plain pinches (avoid ginger essential oil)",
+        "clinical_signs": "Most cats avoid the strong scent",
+        "action": "Non-toxic in tiny fresh culinary amounts."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree"
+      ]
+    },
+    {
+      "id": "chamomile",
+      "name": "German Chamomile",
+      "aliases": [
+        "chamomile",
+        "chamomile tea"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Bisabolol and coumarins (fresh plant chewing can cause GI/skin upset; mild brewed tea is sometimes vet-used)",
+        "clinical_signs": "Vomiting, diarrhea, allergic skin rash in daisy-sensitive dogs",
+        "action": "Keep potted chamomile plants out of chewing reach."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Chamazulene, bisabolol, and essential oils (toxic to cats with repeated/plant ingestion)",
+        "clinical_signs": "Vomiting, diarrhea, contact dermatitis, lethargy",
+        "action": "Avoid chamomile plants and teas for cats."
+      },
+      "safe_alternatives": [
+        "Catnip",
+        "Fresh water"
+      ]
+    },
+    {
+      "id": "hibiscus",
+      "name": "Rose of Sharon / Tropical Hibiscus",
+      "aliases": [
+        "hibiscus",
+        "rose of sharon"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Mild GI irritant (Rose of Sharon hibiscus is ASPCA-listed mildly toxic in large quantities; low severity)",
+        "clinical_signs": "Mild vomiting, diarrhea, nausea if many blooms eaten",
+        "action": "Discourage grazing on fallen blossoms."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Mild GI irritant in blooms",
+        "clinical_signs": "Mild vomiting or loose stool",
+        "action": "Keep indoor hibiscus out of nibbling reach."
+      },
+      "safe_alternatives": [
+        "Orchids",
+        "Roses",
+        "Sunflowers"
+      ]
+    },
+    {
+      "id": "tulsi-cat-safe",
+      "name": "Snapdragons & Gerbera Daisies",
+      "aliases": [
+        "snapdragon",
+        "snapdragons",
+        "gerbera daisy",
+        "gerbera daisies",
+        "zinnia",
+        "marigold"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic ASPCA listed blooms)",
+        "clinical_signs": "None expected",
+        "action": "Safe colorful garden and bouquet blooms for dog homes."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (non-toxic ASPCA listed blooms)",
+        "clinical_signs": "None expected",
+        "action": "Safe cut-flower alternatives to lilies and tulips for cat homes."
+      },
+      "safe_alternatives": [
+        "Roses",
+        "Sunflowers",
+        "Orchids"
+      ]
+    },
+    {
+      "id": "watermelon-seeds",
+      "name": "Pomegranate & Persimmon",
+      "aliases": [
+        "pomegranate",
+        "persimmon",
+        "persimmons"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Tannins and seeds (persimmon seeds can cause small-intestine inflammation/bezoars; pomegranate arils cause GI upset)",
+        "clinical_signs": "Vomiting, stomach ache, loose stool",
+        "action": "Skip pomegranate and persimmon; stick to plain blueberries or apple slices."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Tannins and seed irritation",
+        "clinical_signs": "Mild vomiting or diarrhea",
+        "action": "Avoid sharing with cats."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Seedless watermelon"
+      ]
+    },
+    {
+      "id": "figs",
+      "name": "Figs (Fruit & Fig Tree Sap)",
+      "aliases": [
+        "fig",
+        "figs",
+        "fresh figs",
+        "fig newton"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Ficin enzyme and psoralens in sap/leaves (1 tiny plain ripe fruit rarely harms, but fig trees & leaves irritate mouth/GI)",
+        "clinical_signs": "Drooling, mouth irritation, vomiting, diarrhea",
+        "action": "Keep dogs away from fig trees/sap and skip sugary fig cookies."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Ficin and ficusin in fig plants and fruit",
+        "clinical_signs": "Drooling, vomiting, diarrhea, oral discomfort",
+        "action": "Avoid figs and fig plants around cats."
+      },
+      "safe_alternatives": [
+        "Blueberries",
+        "Cantaloupe"
+      ]
+    },
+    {
+      "id": "rhubarb",
+      "name": "Rhubarb Leaves & Stalks",
+      "aliases": [
+        "rhubarb",
+        "rhubarb leaves",
+        "rhubarb pie"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Soluble calcium oxalate crystals (concentrated heavily in leaves)",
+        "clinical_signs": "Drooling, vomiting, diarrhea, tremors, bloody urine, acute kidney failure",
+        "action": "EMERGENCY if leaves chewed — seek prompt veterinary fluids and calcium monitoring."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Soluble oxalate salts",
+        "clinical_signs": "Drooling, tremors, vomiting, acute kidney injury",
+        "action": "EMERGENCY — fence off garden rhubarb completely."
+      },
+      "safe_alternatives": [
+        "Plain steamed carrots",
+        "Green beans"
+      ]
+    },
+    {
+      "id": "starfruit",
+      "name": "Starfruit (Carambola)",
+      "aliases": [
+        "starfruit",
+        "carambola"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Soluble calcium oxalates and caramboxin",
+        "clinical_signs": "Drooling, vomiting, diarrhea, lethargy, tremors, kidney injury",
+        "action": "Never offer starfruit to dogs; call vet if ingested."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Soluble calcium oxalates",
+        "clinical_signs": "Vomiting, drooling, weakness, acute renal stress",
+        "action": "Keep strictly away from cats."
+      },
+      "safe_alternatives": [
+        "Seedless watermelon",
+        "Peeled apple slices"
+      ]
+    },
+    {
+      "id": "olives",
+      "name": "Plain Pitted Olives (Unsalted)",
+      "aliases": [
+        "olive",
+        "olives",
+        "black olives",
+        "green olives",
+        "olive oil"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plain pitted fruit is non-toxic, BUT brined/stuffed olives carry excessive sodium, garlic, pimento, and hard pit choking hazards",
+        "clinical_signs": "Thirst or stomach upset from salty brine; tooth fracture or blockage from pits",
+        "action": "Avoid brined or garlic-stuffed olives; a drop of plain olive oil is fine."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Green olives contain nepetalactone-like compounds cats love, but brine sodium is very high",
+        "clinical_signs": "Excessive thirst or GI upset from brine",
+        "action": "Skip brined olives and offer catnip instead."
+      },
+      "safe_alternatives": [
+        "Catnip",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "pickles",
+      "name": "Pickles & Relish",
+      "aliases": [
+        "pickle",
+        "pickles",
+        "dill pickle",
+        "relish",
+        "sauerkraut",
+        "kimchi"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Very high sodium, vinegar, and frequently garlic/onion spices in brine (kimchi has garlic/scallions = TOXIC)",
+        "clinical_signs": "Stomach upset, excessive thirst, onion/garlic toxicity if spiced",
+        "action": "Offer plain fresh cucumber slices instead of pickles."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "High sodium, vinegar, and frequent garlic/onion brine",
+        "clinical_signs": "Vomiting, drooling, hemolytic anemia risk if garlic/onion present",
+        "action": "Never offer pickles or kimchi to cats."
+      },
+      "safe_alternatives": [
+        "Fresh plain cucumber"
+      ]
+    },
+    {
+      "id": "liver",
+      "name": "Plain Cooked Beef or Chicken Liver",
+      "aliases": [
+        "liver",
+        "chicken liver",
+        "beef liver",
+        "freeze dried liver"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Nutrient-dense high-value training treat when fed in moderation (<5% of diet to prevent hypervitaminosis A)",
+        "clinical_signs": "Loose dark stool if overfed in one sitting",
+        "action": "Use small pea-sized plain cooked or freeze-dried pieces for training."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Safe in tiny occasional treats (excess chronic liver causes vitamin A toxicity)",
+        "clinical_signs": "None when limited to small treats",
+        "action": "Keep under 5% of total weekly food intake."
+      },
+      "safe_alternatives": [
+        "Freeze-dried chicken breast",
+        "Freeze-dried wild salmon"
+      ]
+    },
+    {
+      "id": "tofu",
+      "name": "Plain Unseasoned Tofu & Edamame",
+      "aliases": [
+        "tofu",
+        "edamame",
+        "soybeans"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unseasoned cooked tofu/shelled edamame is non-toxic (avoid soy sauce, garlic, and tough pods)",
+        "clinical_signs": "Mild gas in soy-sensitive dogs",
+        "action": "Keep plain, shelled, and unseasoned."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plant protein lacks essential feline taurine/arachidonic acid",
+        "clinical_signs": "Mild digestive upset",
+        "action": "Non-toxic in a tiny plain bite, but meat treats are far better for cats."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "chia-flax",
+      "name": "Plain Cooked Chickpeas & Lentils",
+      "aliases": [
+        "chickpeas",
+        "garbanzo beans",
+        "lentils",
+        "black beans",
+        "hummus"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plain cooked unsalted beans are safe in small spoonfuls; HOWEVER hummus almost always contains GARLIC and lemon/tahini (TOXIC)",
+        "clinical_signs": "Gas from plain beans; garlic toxicity from hummus",
+        "action": "Never share store-bought hummus; plain cooked rinsed beans are fine sparingly."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Starchy legumes cause gas; hummus has toxic garlic",
+        "clinical_signs": "GI upset or garlic toxicity",
+        "action": "Skip hummus and legumes for cats."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "coconut-macaroon",
+      "name": "Marshmallows & Candy",
+      "aliases": [
+        "marshmallow",
+        "marshmallows",
+        "candy",
+        "gummy bears",
+        "skittles",
+        "licorice",
+        "gum"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "High sugar and extreme risk of hidden XYLITOL (especially in sugar-free marshmallows, gum, and candy)",
+        "clinical_signs": "Check label immediately for xylitol (EMERGENCY) or chocolate/raisins",
+        "action": "Read the ingredient panel right away — any xylitol requires immediate ER care."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Excess sugar, artificial dyes, and potential xylitol",
+        "clinical_signs": "Vomiting, diarrhea, choking hazard",
+        "action": "Keep all candy sealed away from pets."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "chewing-tobacco",
+      "name": "Nicotine (Cigarettes, Vapes, Pouches & Gum)",
+      "aliases": [
+        "nicotine",
+        "cigarette",
+        "vape",
+        "vape juice",
+        "zyn",
+        "nicotine pouch",
+        "nicotine gum",
+        "tobacco"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Nicotine (rapid autonomic and CNS neurotoxin; vape pods & pouches hold lethal concentrated doses)",
+        "clinical_signs": "Vomiting within 15-60 min, intense drooling, tremors, racing then slow heart, paralysis, respiratory arrest",
+        "action": "CRITICAL EMERGENCY — rush to ER vet immediately!"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Nicotine (even a fraction of one pouch or vape drop can be fatal)",
+        "clinical_signs": "Drooling, vomiting, constricted pupils, tremors, seizures, collapse",
+        "action": "CRITICAL EMERGENCY — go to ER immediately."
+      },
+      "safe_alternatives": [
+        "Store all nicotine products in latched elevated drawers"
+      ]
+    },
+    {
+      "id": "hand-sanitizer",
+      "name": "Hand Sanitizer & Rubbing Alcohol",
+      "aliases": [
+        "hand sanitizer",
+        "purell",
+        "rubbing alcohol",
+        "isopropyl alcohol"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Concentrated ethanol or isopropanol (60-75% alcohol)",
+        "clinical_signs": "Vomiting, staggering, rapid drop in blood sugar and body temperature, respiratory depression",
+        "action": "EMERGENCY — even small amounts of gel can intoxicate small dogs quickly."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Concentrated ethanol/isopropanol (absorbed rapidly orally or licked from fur)",
+        "clinical_signs": "Ataxia, vomiting, hypothermia, coma",
+        "action": "EMERGENCY — wash off fur immediately if spilled and call ER vet."
+      },
+      "safe_alternatives": [
+        "Wash hands with plain soap and water before petting"
+      ]
+    },
+    {
+      "id": "garlic-chives-spring",
+      "name": "Chives, Leeks & Wild Alliums",
+      "aliases": [
+        "chive",
+        "chives",
+        "leek",
+        "leeks",
+        "wild onion",
+        "wild garlic",
+        "scallion"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Organosulfoxides causing Heinz body hemolytic anemia",
+        "clinical_signs": "Vomiting, lethargy, pale gums, rapid heart rate, reddish urine 1-5 days post-ingestion",
+        "action": "Remove backyard wild onions/chives and contact vet if grazed."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Organosulfoxides (cats are extremely sensitive to all Allium species)",
+        "clinical_signs": "Weakness, pale gums, vomiting, severe hemolytic anemia",
+        "action": "Seek prompt veterinary care even for nibbled chive blades."
+      },
+      "safe_alternatives": [
+        "Cat grass",
+        "Fresh basil"
+      ]
+    },
+    {
+      "id": "apple-core",
+      "name": "Pecans & Acorns (Oak Leaves)",
+      "aliases": [
+        "acorn",
+        "acorns",
+        "oak leaves",
+        "oak tree"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Gallotannins (plus whole acorn intestinal obstruction risk)",
+        "clinical_signs": "Vomiting, bloody diarrhea, abdominal pain, lethargy, kidney/liver injury in large ingestions",
+        "action": "Rake fallen acorns and watch puppies on autumn walks; call vet if vomiting starts."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Gallotannins",
+        "clinical_signs": "GI upset, vomiting, lethargy",
+        "action": "Keep decorative autumn acorns out of play reach."
+      },
+      "safe_alternatives": [
+        "Wool-felt snuffle mat",
+        "Freeze-dried chicken"
+      ]
+    },
+    {
+      "id": "wisteria",
+      "name": "Wisteria & Morning Glory",
+      "aliases": [
+        "wisteria",
+        "morning glory",
+        "sweet pea"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lectin and wisterin glycoside (concentrated in seed pods)",
+        "clinical_signs": "Severe vomiting (sometimes bloody), diarrhea, dehydration, depression",
+        "action": "Sweep up fallen wisteria seed pods and call vet if pods are chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lectin and wisterin",
+        "clinical_signs": "Vomiting, diarrhea, lethargy",
+        "action": "Keep climbing vines/pods inaccessible to outdoor or patio cats."
+      },
+      "safe_alternatives": [
+        "Climbing roses (thornless)",
+        "Jasmine (true Jasminum — verify not toxic Carolina jessamine)"
+      ]
+    },
+    {
+      "id": "bleeding-heart",
+      "name": "Dahlia, Iris & Gladiolus",
+      "aliases": [
+        "dahlia",
+        "dahlias",
+        "iris",
+        "irises",
+        "gladiolus",
+        "calla lily"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Pentacyclic terpenoids / calcium oxalates (calla lily) / iris rhizome irritants",
+        "clinical_signs": "Drooling, oral irritation, vomiting, diarrhea, mild skin dermatitis",
+        "action": "Keep flower beds fenced and bulbs stored away from diggers."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Irritant alkaloids / calcium oxalates (verify calla lily vs deadly true lily)",
+        "clinical_signs": "Drooling, mouth pain, vomiting, diarrhea",
+        "action": "Avoid indoor bouquets containing iris, gladiolus, or calla lilies."
+      },
+      "safe_alternatives": [
+        "Orchids",
+        "Snapdragons",
+        "Sunflowers"
+      ]
+    },
+    {
+      "id": "bird-of-paradise",
+      "name": "Bird of Paradise (Strelitzia reginae)",
+      "aliases": [
+        "bird of paradise",
+        "strelitzia"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Hydrocyanic/tannin irritants in fruit and seeds",
+        "clinical_signs": "Mild nausea, vomiting, drowsiness",
+        "action": "Keep seeds and blooms away from pets (note: unrelated Caesalpinia 'Mexican bird of paradise' is more severe)."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Mild GI irritants in seeds/flowers",
+        "clinical_signs": "Nausea, vomiting, lethargy",
+        "action": "Swap for pet-safe parlor palm or money tree."
+      },
+      "safe_alternatives": [
+        "Parlor palm",
+        "Money tree",
+        "Calathea"
+      ]
+    },
+    {
+      "id": "croton",
+      "name": "Croton (Codiaeum variegatum)",
+      "aliases": [
+        "croton",
+        "codiaeum"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Diterpene esters in sap",
+        "clinical_signs": "Oral irritation, blistering, vomiting, diarrhea, skin rash",
+        "action": "Keep out of reach; wash mouth/paws if sap touches skin."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Irritating diterpene sap",
+        "clinical_signs": "Drooling, vomiting, diarrhea, paw/skin irritation",
+        "action": "Replace with non-toxic colorful Calathea."
+      },
+      "safe_alternatives": [
+        "Calathea",
+        "Maranta prayer plant"
+      ]
+    },
+    {
+      "id": "schefflera",
+      "name": "Umbrella Plant (Schefflera)",
+      "aliases": [
+        "umbrella plant",
+        "schefflera",
+        "dwarf umbrella tree"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals and saponins",
+        "clinical_signs": "Oral irritation, intense burning, drooling, vomiting, difficulty swallowing",
+        "action": "Keep out of reach; rinse mouth with cool water if chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals and saponins",
+        "clinical_signs": "Oral pain, heavy drooling, vomiting, ataxia",
+        "action": "Replace with non-toxic money tree (Pachira aquatica)."
+      },
+      "safe_alternatives": [
+        "Money tree (Pachira aquatica)",
+        "Parlor palm"
+      ]
+    },
+    {
+      "id": "amaryllis",
+      "name": "Amaryllis (Hippeastrum)",
+      "aliases": [
+        "amaryllis",
+        "hippeastrum",
+        "belladonna lily"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lycorine and phenanthridine alkaloids (heaviest in bulbs)",
+        "clinical_signs": "Vomiting, depression, diarrhea, abdominal pain, hypersalivation, tremors",
+        "action": "Keep holiday waxed bulbs out of reach; call vet if bulb chewed."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Lycorine alkaloids",
+        "clinical_signs": "Vomiting, drooling, lethargy, tremors, low blood pressure",
+        "action": "Avoid live amaryllis in cat homes."
+      },
+      "safe_alternatives": [
+        "Christmas cactus",
+        "Phalaenopsis orchid"
+      ]
+    },
+    {
+      "id": "alocasia",
+      "name": "Elephant Ear & Alocasia / Caladium",
+      "aliases": [
+        "elephant ear",
+        "alocasia",
+        "caladium",
+        "colocasia"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Immediate oral pain, drooling, tongue/lip swelling, vomiting",
+        "action": "Rinse mouth gently and contact vet if swelling occurs."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Insoluble calcium oxalate crystals",
+        "clinical_signs": "Severe oral irritation, foaming drool, vomiting, difficulty swallowing",
+        "action": "Keep out of cat homes; choose large non-toxic Calathea instead."
+      },
+      "safe_alternatives": [
+        "Calathea orbifolia",
+        "Parlor palm",
+        "Cast iron plant"
+      ]
+    },
+    {
+      "id": "grapes-cream-of-tartar",
+      "name": "Cream of Tartar (Potassium Bitartrate)",
+      "aliases": [
+        "cream of tartar",
+        "potassium bitartrate"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Concentrated potassium bitartrate (same nephrotoxic compound identified in grapes/raisins)",
+        "clinical_signs": "Vomiting, lethargy, acute kidney injury (including homemade playdough made with cream of tartar)",
+        "action": "EMERGENCY — treat identically to heavy grape/raisin ingestion and call ER vet immediately!"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Potassium bitartrate",
+        "clinical_signs": "Vomiting, anorexia, potential acute renal injury",
+        "action": "Keep baking jars and homemade playdough strictly away; call vet if ingested."
+      },
+      "safe_alternatives": [
+        "Store all baking powders and craft doughs in latched containers"
+      ]
+    },
+    {
+      "id": "raw-meat-bones",
+      "name": "Unsalted Bone Broth (Onion & Garlic Free)",
+      "aliases": [
+        "bone broth",
+        "chicken broth",
+        "beef broth",
+        "pet bone broth"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsalted onion/garlic-free broth is safe & hydrating; WARNING: grocery broths almost always contain onion & garlic (TOXIC)",
+        "clinical_signs": "None when verified 100% onion/garlic/salt-free",
+        "action": "Check every label for 'onion' or 'garlic' before pouring over kibble."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain unsalted onion/garlic-free broth boosts feline hydration; never grocery broth with onion/garlic",
+        "clinical_signs": "None when verified plain pet-safe",
+        "action": "Serve lukewarm plain bone broth without salt or alliums."
+      },
+      "safe_alternatives": [
+        "Filtered circulating water",
+        "Plain boiled chicken water"
+      ]
+    },
+    {
+      "id": "cat-food-for-dog",
+      "name": "Cat Food (Eaten by Dogs) / Dog Food (Eaten by Cats)",
+      "aliases": [
+        "cat food",
+        "dog food",
+        "kibble"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Non-toxic acutely, but cat food is much higher in fat and protein (can trigger GI upset or pancreatitis if raided daily)",
+        "clinical_signs": "Loose stool, vomiting, weight gain",
+        "action": "Elevate cat feeding bowls; occasional stolen bite is not an emergency."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Non-toxic acutely, BUT dog food lacks essential taurine, preformed vitamin A, and arachidonic acid — fatal deficiency if fed long-term",
+        "clinical_signs": "No acute reaction from a few kibbles; severe heart/vision failure if fed as a diet",
+        "action": "Always feed cats complete AAFCO-balanced feline food."
+      },
+      "safe_alternatives": [
+        "Programmed separate portions via Wi-Fi smart feeder"
+      ]
+    },
+    {
+      "id": "watermelon-rind",
+      "name": "Bananas Peels, Corn Husks & Fruit Rinds",
+      "aliases": [
+        "watermelon rind",
+        "orange rind",
+        "banana peel",
+        "corn husk"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Indigestible tough plant fiber (GI obstruction & stomach upset hazard)",
+        "clinical_signs": "Vomiting, straining, abdominal pain",
+        "action": "Discard rinds/husks in lidded trash; call vet if large pieces swallowed."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Indigestible tough fiber",
+        "clinical_signs": "Gagging or vomiting",
+        "action": "Keep kitchen compost covered."
+      },
+      "safe_alternatives": [
+        "Seedless watermelon cubes",
+        "Plain steamed carrots"
+      ]
+    },
+    {
+      "id": "ice-cubes",
+      "name": "Ice Cubes & Cold Water",
+      "aliases": [
+        "ice",
+        "ice cubes",
+        "ice water"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None (safe cooling crunch; large hard cubes can chip worn teeth in aggressive chewers — use crushed ice for small/senior dogs)",
+        "clinical_signs": "None expected",
+        "action": "Offer crushed ice or cool water after warm walks."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "None (fun cooling enrichment floating in water bowl)",
+        "clinical_signs": "None expected",
+        "action": "Drop 1 cube into ceramic water bowl on hot afternoons."
+      },
+      "safe_alternatives": [
+        "Chilled travel water bottle",
+        "Ceramic water fountain"
+      ]
+    },
+    {
+      "id": "pork-rawhide",
+      "name": "Rawhide Chews",
+      "aliases": [
+        "rawhide",
+        "rawhide bone",
+        "rawhide chew"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Swallowed gummy chunks swell in the stomach causing choking or esophageal/intestinal blockage",
+        "clinical_signs": "Gagging, vomiting, refusal to eat",
+        "action": "Supervise tightly or switch to digestible single-ingredient chews."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Choking hazard and inappropriate hardness",
+        "clinical_signs": "Gagging",
+        "action": "Do not offer rawhide to cats."
+      },
+      "safe_alternatives": [
+        "Freeze-dried single-ingredient treats",
+        "Snuffle foraging mat"
+      ]
+    },
+    {
+      "id": "cheese-blue",
+      "name": "Blue Cheese, Roquefort & Moldy Food",
+      "aliases": [
+        "blue cheese",
+        "roquefort",
+        "gorgonzola",
+        "stilton",
+        "moldy food",
+        "compost",
+        "moldy bread"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Roquefortine C and tremorgenic mycotoxins (Penicillium mold)",
+        "clinical_signs": "Rapid onset vomiting, diarrhea, fever, severe muscle tremors, seizures",
+        "action": "EMERGENCY — keep compost bins locked and never share blue cheese or spoiled leftovers."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Roquefortine C / tremorgenic mycotoxins",
+        "clinical_signs": "Vomiting, tremors, hyperthermia, seizures",
+        "action": "EMERGENCY — seek veterinary care immediately if tremors start."
+      },
+      "safe_alternatives": [
+        "Plain cooked chicken",
+        "Freeze-dried salmon"
+      ]
+    },
+    {
+      "id": "marijuana-cbd",
+      "name": "Hemp / Pure THC-Free Pet CBD Oil",
+      "aliases": [
+        "cbd",
+        "cbd oil",
+        "hemp oil"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Unregulated human CBD oils frequently contain trace THC, xylitol, or essential oils (peppermint/grape flavoring)",
+        "clinical_signs": "Lethargy, wobbliness, GI upset if contaminated or overdosed",
+        "action": "Only use veterinary-reviewed COA-tested THC-free pet products and verify zero xylitol."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Carrier oils/terpenes and inconsistent purity in human CBD drops",
+        "clinical_signs": "Drooling, vomiting, sedation",
+        "action": "Consult your veterinarian before giving any cannabinoid supplement to cats."
+      },
+      "safe_alternatives": [
+        "Veterinarian-guided calming plan",
+        "Calming donut bed"
+      ]
+    },
+    {
+      "id": "fluoride-toothpaste",
+      "name": "Human Toothpaste (Fluoride & Xylitol)",
+      "aliases": [
+        "toothpaste",
+        "human toothpaste",
+        "mouthwash",
+        "listerine"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Often contains XYLITOL (lethal insulin surge/liver failure) plus fluoride and foaming detergents",
+        "clinical_signs": "Vomiting, drooling, rapid hypoglycemia/weakness if xylitol present",
+        "action": "Check label immediately for xylitol; ALWAYS use enzymatic pet toothpaste instead."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Fluoride, detergents, essential mint oils, and potential xylitol",
+        "clinical_signs": "Drooling, vomiting, GI irritation, cardiac/neurologic signs with heavy fluoride",
+        "action": "Use only veterinary poultry- or seafood-flavored feline toothpaste."
+      },
+      "safe_alternatives": [
+        "Veterinary enzymatic pet toothpaste"
+      ]
+    },
+    {
+      "id": "ant-baits",
+      "name": "Ant & Roach Baits (Boric Acid / Avermectin / Fipronil)",
+      "aliases": [
+        "ant bait",
+        "ant trap",
+        "terro",
+        "roach bait",
+        "boric acid",
+        "borax"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Low concentration in enclosed traps (plastic housing choking/GI risk), though bulk borax/boric acid powder IS TOXIC",
+        "clinical_signs": "Mild stomach upset from 1 trap; vomiting/kidney stress from bulk powder",
+        "action": "Keep traps behind appliances; call vet with exact active ingredient if chewed open."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Enclosed baits are low dose, but bulk boric acid/borax or organophosphate sprays are toxic",
+        "clinical_signs": "Drooling, vomiting",
+        "action": "Place traps strictly out of paw reach; bring package if chewed."
+      },
+      "safe_alternatives": [
+        "Sealed bait stations placed behind heavy inaccessible appliances"
+      ]
+    },
+    {
+      "id": "essential-oil-diffuser",
+      "name": "Essential Oil Diffusers (Clove, Cinnamon, Wintergreen, Ylang-Ylang, Citrus, Pine)",
+      "aliases": [
+        "essential oil",
+        "diffuser",
+        "oil diffuser",
+        "clove oil",
+        "wintergreen oil",
+        "ylang ylang",
+        "pine oil",
+        "peppermint oil"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Concentrated volatile phenols, ketones, and terpenes (especially wintergreen = methyl salicylate & tea tree)",
+        "clinical_signs": "Drooling, vomiting, wobbliness, coughing, tremors, liver injury",
+        "action": "Never apply undiluted oils or diffuse heavily in closed rooms; move pet to fresh air and call vet."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Cats lack liver glucuronosyltransferase enzymes to process phenols/terpenes — micro-droplets settle on fur and are licked off",
+        "clinical_signs": "Heavy drooling, coughing/wheezing, ataxia, tremors, acute liver failure",
+        "action": "Avoid ultrasonic reed/mist essential oil diffusers in cat homes; move to fresh air and contact vet if symptomatic."
+      },
+      "safe_alternatives": [
+        "Fresh-air ventilation",
+        "HEPA air purifier",
+        "Catnip"
+      ]
+    },
+    {
+      "id": "fabric-softener",
+      "name": "Dryer Sheets & Fabric Softener",
+      "aliases": [
+        "dryer sheet",
+        "dryer sheets",
+        "fabric softener",
+        "detergent"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cationic detergents (corrosive mucosal irritation + sheet GI obstruction)",
+        "clinical_signs": "Drooling, oral ulcers, vomiting, lethargy, intestinal blockage",
+        "action": "Keep laundry rooms closed; call vet if eaten."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Cationic detergents (toxic orally and licked off fur)",
+        "clinical_signs": "Oral ulcers, foaming drool, vomiting, depression",
+        "action": "Never rub cats with dryer sheets for static — use a cool-mist silicone brush instead."
+      },
+      "safe_alternatives": [
+        "Wool dryer balls (unscented)",
+        "Cool-mist silicone grooming brush"
+      ]
+    },
+    {
+      "id": "lotion-minoxidil",
+      "name": "Minoxidil (Rogaine Hair-Growth Foam/Liquid)",
+      "aliases": [
+        "minoxidil",
+        "rogaine",
+        "hair growth serum",
+        "topical minoxidil"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Potent vasodilator causing severe hypotension and cardiac injury",
+        "clinical_signs": "Lethargy, vomiting, dangerously low blood pressure, fluid in lungs",
+        "action": "EMERGENCY — even licking a treated pillowcase can poison pets; seek ER care immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "EXTREMELY LETHAL to cats (even trace drops licked from hands, pillows, or scalp cause fatal heart failure/pulmonary edema)",
+        "clinical_signs": "Lethargy, hiding, rapid/labored breathing, vomiting, low blood pressure, fatal heart failure within 24-72h",
+        "action": "CRITICAL FELINE EMERGENCY — rush to ER vet immediately if ANY exposure is suspected!"
+      },
+      "safe_alternatives": [
+        "Wash hands thoroughly and keep treated pillows/hair completely separate from pets"
+      ]
+    },
+    {
+      "id": "5-fu",
+      "name": "5-Fluorouracil (5-FU) Skin Cancer Cream",
+      "aliases": [
+        "fluorouracil",
+        "5-fu",
+        "efudex",
+        "carac",
+        "fluoroplex"
+      ],
+      "category": "medication",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Antimetabolite chemotherapy agent — extremely narrow lethal threshold in dogs",
+        "clinical_signs": "Violent vomiting, bloody diarrhea, uncontrollable seizures, bone marrow collapse",
+        "action": "CRITICAL EMERGENCY — licking even a trace from a tube or skin can be rapidly fatal."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "5-Fluorouracil chemotherapy neuro/hematotoxin",
+        "clinical_signs": "Vomiting, severe seizures, ataxia, bone marrow suppression",
+        "action": "CRITICAL EMERGENCY — rush to ER immediately."
+      },
+      "safe_alternatives": [
+        "Store prescription dermatology tubes in locked boxes and cover treated skin"
+      ]
+    },
+    {
+      "id": "grapes-coconut-sugar",
+      "name": "Stevia, Monk Fruit & Erythritol",
+      "aliases": [
+        "stevia",
+        "monk fruit",
+        "erythritol",
+        "sucralose",
+        "splenda",
+        "aspartame"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Not acutely insulin-toxic like xylitol, BUT commercial sweetener blends frequently mix xylitol or cause diarrhea",
+        "clinical_signs": "Diarrhea or gas in larger amounts; ALWAYS verify zero xylitol in blend",
+        "action": "Read every word on the packet to confirm NO xylitol/birch sugar is mixed in."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Unnecessary artificial/non-nutritive sweeteners (check for xylitol)",
+        "clinical_signs": "Mild GI upset",
+        "action": "Avoid sharing sweetened human snacks with cats."
+      },
+      "safe_alternatives": [
+        "Plain berries",
+        "Freeze-dried meat treats"
+      ]
+    },
+    {
+      "id": "cranberry-oat-milk",
+      "name": "Oat Milk, Almond Milk & Soy Milk",
+      "aliases": [
+        "oat milk",
+        "almond milk",
+        "soy milk",
+        "plant milk"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Plain unsweetened is non-toxic, BUT sweetened/barista versions may contain xylitol, vanilla alcohol, or heavy oils",
+        "clinical_signs": "Mild loose stool from gums/oils",
+        "action": "Verify zero xylitol; plain water is always best."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Zero feline benefit; check strictly for added flavors/sweeteners",
+        "clinical_signs": "Mild GI upset",
+        "action": "Serve fresh circulating water instead."
+      },
+      "safe_alternatives": [
+        "Fresh filtered water from ceramic fountain"
+      ]
+    },
+    {
+      "id": "eggplant",
+      "name": "Plain Cooked Eggplant",
+      "aliases": [
+        "eggplant",
+        "aubergine"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Cooked plain flesh is generally non-toxic (nightshade family — raw plant leaves/stems have solanine; avoid if dog has arthritis/oxalates)",
+        "clinical_signs": "Rare mild allergy or stomach upset",
+        "action": "Avoid raw plant parts and garlic/oil eggplant dishes."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Nightshade plant leaves/stems toxic; plain cooked flesh unnecessary",
+        "clinical_signs": "Mild GI upset",
+        "action": "Keep garden eggplant foliage out of reach."
+      },
+      "safe_alternatives": [
+        "Plain steamed zucchini",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "beets",
+      "name": "Plain Cooked Beets",
+      "aliases": [
+        "beet",
+        "beets",
+        "beetroot"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked unsalted beets are safe (harmlessly tints urine/stool pink; avoid pickled spiced beets)",
+        "clinical_signs": "Harmless pink-tinted stool or urine",
+        "action": "Serve plain cooked peeled cubes occasionally; avoid in dogs with oxalate bladder stones."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny plain cooked bits",
+        "clinical_signs": "None expected",
+        "action": "Skip pickled beets."
+      },
+      "safe_alternatives": [
+        "Plain steamed carrots",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "sweet-bell-peas",
+      "name": "Plain Cooked Butternut & Acorn Squash",
+      "aliases": [
+        "butternut squash",
+        "acorn squash",
+        "spaghetti squash",
+        "squash"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain peeled seedless cooked squash is safe & fiber-rich",
+        "clinical_signs": "None expected",
+        "action": "Bake or steam plain without butter, brown sugar, or nutmeg."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked squash is safe in tiny digestive-fiber spoonfuls",
+        "clinical_signs": "None expected",
+        "action": "Serve plain and unspiced only."
+      },
+      "safe_alternatives": [
+        "Plain pumpkin puree",
+        "Plain sweet potato"
+      ]
+    },
+    {
+      "id": "cottage-kefir",
+      "name": "Plain Unsweetened Kefir",
+      "aliases": [
+        "kefir"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Fermented milk with very low lactose (verify 100% plain and xylitol-free)",
+        "clinical_signs": "Mild loose stool if introduced too quickly",
+        "action": "Start with 1 tsp plain unsweetened kefir as a probiotic topper."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Low lactose, still dairy — introduce cautiously if at all",
+        "clinical_signs": "Soft stool in sensitive cats",
+        "action": "Use veterinary feline probiotics for GI support instead."
+      },
+      "safe_alternatives": [
+        "Veterinary pet probiotic",
+        "Plain pumpkin"
+      ]
+    },
+    {
+      "id": "flax-chia",
+      "name": "Plain Cooked Millet & Barley",
+      "aliases": [
+        "millet",
+        "barley",
+        "farro"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "None when thoroughly cooked plain in water",
+        "clinical_signs": "None expected",
+        "action": "Serve plain unseasoned in modest amounts."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Non-toxic in tiny cooked grains",
+        "clinical_signs": "None expected",
+        "action": "Cats thrive on animal protein first."
+      },
+      "safe_alternatives": [
+        "Plain rice",
+        "Plain cooked chicken"
+      ]
+    },
+    {
+      "id": "watercress-sprouts",
+      "name": "Plain Cooked Quail Egg & Duck",
+      "aliases": [
+        "duck",
+        "quail egg",
+        "venison",
+        "bison",
+        "rabbit"
+      ],
+      "category": "food",
+      "dog": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain fully cooked boneless lean meat/quail egg is safe (trim rich duck fat to protect pancreas)",
+        "clinical_signs": "Pancreatitis risk from fatty skin only",
+        "action": "Cook plain without bones or garlic/onion seasoning."
+      },
+      "cat": {
+        "verdict": "SAFE",
+        "active_toxin": "Plain cooked boneless lean duck/rabbit/quail egg is an excellent novel feline protein",
+        "clinical_signs": "None when lean and unseasoned",
+        "action": "Trim rich skin and cook plain."
+      },
+      "safe_alternatives": [
+        "Freeze-dried salmon",
+        "Freeze-dried chicken"
+      ]
+    },
+    {
+      "id": "glue",
+      "name": "Polyurethane Wood Glue (Gorilla Glue)",
+      "aliases": [
+        "gorilla glue",
+        "wood glue",
+        "polyurethane glue",
+        "superglue",
+        "expanding glue"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Expands 3-4x in warm moist stomach acid into a rock-hard foam cast requiring emergency surgery",
+        "clinical_signs": "Vomiting, retching, distended painful abdomen, refusal to eat",
+        "action": "CRITICAL EMERGENCY — do NOT induce vomiting; go to ER vet immediately for X-ray."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Expanding foam foreign-body obstruction",
+        "clinical_signs": "Vomiting, gagging, abdominal distension",
+        "action": "CRITICAL EMERGENCY — rush to ER vet immediately."
+      },
+      "safe_alternatives": [
+        "Keep all workshop adhesives locked in tool chests"
+      ]
+    },
+    {
+      "id": "paint-ball",
+      "name": "Paintballs",
+      "aliases": [
+        "paintball",
+        "paintballs"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Polyethylene glycol, glycerol & sorbitol causing severe acute hypernatremia (salt-like brain swelling)",
+        "clinical_signs": "Vomiting, staggering, blindness, tremors, seizures within hours",
+        "action": "EMERGENCY — seek ER fluid/electrolyte monitoring immediately."
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Polyethylene glycol / osmotic electrolyte shift",
+        "clinical_signs": "Vomiting, ataxia, tremors, seizures",
+        "action": "EMERGENCY — seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "Clean up spent paintballs thoroughly off lawns"
+      ]
+    },
+    {
+      "id": "glow-sticks",
+      "name": "Glow Sticks (Dibutyl Phthalate)",
+      "aliases": [
+        "glow stick",
+        "glow sticks",
+        "glow jewelry"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Bitter non-systemic irritant (dibutyl phthalate)",
+        "clinical_signs": "Dramatic foaming, drooling, frantic pawing at mouth, temporary gagging (looks scary, rarely systemic)",
+        "action": "Offer a small tasty treat/water to clear bitter taste, wipe glowing fur in a dark room, and call vet if persistent vomiting."
+      },
+      "cat": {
+        "verdict": "CAUTION",
+        "active_toxin": "Intensely bitter dibutyl phthalate liquid",
+        "clinical_signs": "Profuse foaming drool, bolting, agitation, gagging",
+        "action": "Wipe fur thoroughly so cat stops licking it, offer water/wet food, and monitor closely."
+      },
+      "safe_alternatives": [
+        "Rechargeable amber LED safety collar (no breakable liquid tubes)"
+      ]
+    },
+    {
+      "id": "blue-green-algae",
+      "name": "Blue-Green Algae (Cyanobacteria Pond Scum)",
+      "aliases": [
+        "blue green algae",
+        "blue-green algae",
+        "pond algae",
+        "algae bloom",
+        "cyanobacteria"
+      ],
+      "category": "household",
+      "dog": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Microcystins (lethal acute liver failure) and anatoxins (rapid neurotoxic respiratory paralysis)",
+        "clinical_signs": "Vomiting, staggering, tremors, seizures, collapse, pale gums within 15 minutes to hours of swimming/drinking",
+        "action": "CRITICAL LIFE-OR-DEATH EMERGENCY — rinse coat immediately and rush to ER vet!"
+      },
+      "cat": {
+        "verdict": "EMERGENCY",
+        "active_toxin": "Microcystins / anatoxins",
+        "clinical_signs": "Rapid vomiting, tremors, collapse, liver failure",
+        "action": "CRITICAL EMERGENCY — seek immediate ER care."
+      },
+      "safe_alternatives": [
+        "Bring a leak-proof dog travel water bottle on every trail and lake walk"
+      ]
+    },
+    {
+      "id": "poinsettia-mistletoe-pine",
+      "name": "Christmas Tree Water & Pine Needles",
+      "aliases": [
+        "christmas tree water",
+        "pine needles",
+        "tree preservative"
+      ],
+      "category": "plant",
+      "dog": {
+        "verdict": "CAUTION",
+        "active_toxin": "Stagnant bacteria, pine sap irritants, fertilizers/aspirin in tree preservatives, and sharp needle GI puncture risk",
+        "clinical_signs": "Vomiting, diarrhea, mouth irritation",
+        "action": "Use a covered tree stand with plain fresh water only (no preservative packets)."
+      },
+      "cat": {
+        "verdict": "TOXIC",
+        "active_toxin": "Pine needle oils/sap + chemical water preservatives (aspirin/fertilizer)",
+        "clinical_signs": "Drooling, vomiting, diarrhea, lethargy; liver risk from tree preservatives",
+        "action": "Cover stand basin tightly and skip chemical tree-water additives."
+      },
+      "safe_alternatives": [
+        "Covered tree stand with plain water",
+        "Pet-safe cat grass"
+      ]
+    }
+  ]
+}
